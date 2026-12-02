@@ -1,0 +1,393 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "id": "m3-s4",
+      "title": "Quiet repositories can still have documented downstream use",
+      "description": "h11 and Rich had zero verified non-merge commits in the saved 90-day window, while other projects declared them as runtime dependencies.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-1",
+      "topics": [
+        "downstream",
+        "activity"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "h11 and Rich had zero verified non-merge commits in the saved 90-day window, while other projects declared them as runtime dependencies."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "These are six selected cases. Zero measured non-merge commits does not mean zero development of every kind, abandonment, security, or current support. The 90-day UTC window is [2026-07-16T03:14:56.854050Z, 2026-10-14T03:14:56.854050Z)."
+    },
+    {
+      "id": "m2-s4",
+      "title": "Counterexamples exposed the limits of repository age",
+      "description": "Age separation fell from AUC 0.976 to 0.708 after 30 older maintenance counterexamples were added.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-2",
+      "topics": [
+        "age"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "Age separation fell from AUC 0.976 to 0.708 after 30 older maintenance counterexamples were added."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "These overlapping cohorts are not independent test sets. Maintenance counterexamples were deliberately activity-selected. The 0.925 comes from this slide image; do not substitute 0.931 from another slide/version. Recent pushes are not a universal maintenance or trust verdict."
+    },
+    {
+      "id": "m2-s6",
+      "title": "Development after viral attention varied by project",
+      "description": "OpenClaw had commits in all eight observed follow-up weeks; DeepSeek-R1 had commits in four.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-3",
+      "topics": [
+        "temporal"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "OpenClaw had commits in all eight observed follow-up weeks; DeepSeek-R1 had commits in four."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "DeepSeek-R1 lacks a complete pre-peak baseline. Repository purpose and scale differ; panel scales differ. Stars measure attention and commit counts do not establish code quality, trust or causation. Later frozen-head recounts do not reconstruct historical branch state."
+    },
+    {
+      "id": "m4-s5",
+      "title": "The export preserves unknown counts as unknown",
+      "description": "For Ripgrep, the CLI records an observed minimum of 24 commits while keeping the exact count null.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-4",
+      "topics": [
+        "coverage"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "For Ripgrep, the CLI records an observed minimum of 24 commits while keeping the exact count null."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "This is an older saved CLI screenshot. The CSV records coverage; it does not itself contain Ripgrep\u2019s 24 lower bound, which is supported by the slide and activity figure. The example explains a representation, not a live API response."
+    },
+    {
+      "id": "m3-s7",
+      "title": "Documented alternatives and recorded forks are different relationships",
+      "description": "The provenance map distinguishes three documented OpenClaw relationships from one GitHub-recorded fork.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-5",
+      "topics": [
+        "provenance"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "The provenance map distinguishes three documented OpenClaw relationships from one GitHub-recorded fork."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "Documentation does not prove code inheritance, originality, independent implementation or quality. A false fork flag alone does not prove original authorship. Pinned README and metadata artifacts are not bundled in the small source ZIP."
+    },
+    {
+      "id": "m3-s5",
+      "title": "Daily timing conclusions depend on day boundaries",
+      "description": "Re-binning the same REA commits into UTC\u221212, UTC and UTC+14 changes the daily curve.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-6",
+      "topics": [
+        "temporal"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "Re-binning the same REA commits into UTC\u221212, UTC and UTC+14 changes the daily curve."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "These zones are illustrative scenarios, not verified star-history API boundaries or an uncertainty interval. No estimated star-to-commit lag or causal ordering is established."
+    },
+    {
+      "id": "m1-s8",
+      "title": "Several popularity metrics repeat the same information",
+      "description": "Fork count and network count had a displayed correlation of 1.00; other popularity counts were also strongly correlated.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-7",
+      "topics": [
+        "redundancy"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "Fork count and network count had a displayed correlation of 1.00; other popularity counts were also strongly correlated."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "A displayed correlation of 1.00 is rounded and sample-specific. Correlation does not automatically determine which inputs a model should remove."
+    },
+    {
+      "id": "m1-s5",
+      "title": "The original labels were strongly imbalanced by age",
+      "description": "The original sample had 48 good repositories and no uncertain repositories in the 10+ year age group.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-8",
+      "topics": [
+        "age"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "The original sample had 48 good repositories and no uncertain repositories in the 10+ year age group."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "This is the original cohort, not the later 166- or 240-repository dataset. No within-group AUC can be estimated where one class is absent."
+    },
+    {
+      "id": "m2-s5",
+      "title": "Signals behaved differently across repository age groups",
+      "description": "In the expanded sample, recent pushes and open issue counts separated the 2\u20135 year groups more clearly than stars or forks.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-9",
+      "topics": [
+        "age",
+        "activity"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "In the expanded sample, recent pushes and open issue counts separated the 2\u20135 year groups more clearly than stars or forks."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "The Milestone 1 heatmap uses direction-independent AUC, while this heatmap uses raw AUC. Do not compare their colors directly. Age buckets still contain selection effects and small samples. Open issue counts do not establish issue quality or responsiveness."
+    },
+    {
+      "id": "m4-s4",
+      "title": "The CLI connects a finding to inspectable source evidence",
+      "description": "The h11 assessment links its zero-commit measurement to HTTPcore and Uvicorn dependency evidence.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-10",
+      "topics": [
+        "sources"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "The h11 assessment links its zero-commit measurement to HTTPcore and Uvicorn dependency evidence."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "Screenshots document an earlier local implementation and may differ from the current tabbed CLI. Dependency declarations establish use relationships, not deployment volume or a safety guarantee."
+    },
+    {
+      "id": "m4-s6",
+      "title": "The CLI presents a short finding and its limits together",
+      "description": "The OpenClaw finding summarizes the eight-versus-four active-week comparison and states its coverage limits.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-11",
+      "topics": [
+        "agent_usage"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "The OpenClaw finding summarizes the eight-versus-four active-week comparison and states its coverage limits."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "This is a screenshot of a saved tool output, not independent new research. Do not claim the historical statement is a live repository status."
+    },
+    {
+      "id": "m1-s7",
+      "title": "Removing Microsoft repositories did not erase the observed separation",
+      "description": "The original comparison retained strong signal separation after Microsoft-owned repositories were removed.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-12",
+      "topics": [
+        "label_selection"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "The original comparison retained strong signal separation after Microsoft-owned repositories were removed."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "This does not remove all organization, ecosystem or dataset-selection bias. The supplied image is cropped at the bottom, so some labels/legend are unavailable. Preserve it as a historical exhibit or rebuild from source code before prominent publication."
+    },
+    {
+      "id": "m1-s6",
+      "title": "Age stratification changed which signals looked useful",
+      "description": "Push recency retained separation within age groups, but the strength depended on the group.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-13",
+      "topics": [
+        "age"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "Push recency retained separation within age groups, but the strength depended on the group."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "The 5\u201310 year group had only one uncertain repository, making the 1.00 especially unstable. Stratification does not eliminate confounding. This is an earlier cohort than Milestone 2 slide 5."
+    },
+    {
+      "id": "m1-s4",
+      "title": "The baseline ranked candidate repository signals",
+      "description": "Age, issue counts, subscribers and push recency separated the original labeled groups more strongly than several other metadata signals.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-14",
+      "topics": [
+        "baseline"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "Age, issue counts, subscribers and push recency separated the original labeled groups more strongly than several other metadata signals."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "Exploratory separation is not held-out model accuracy, a calibrated probability of trust or causal evidence. Use alongside the later stress test rather than as the headline result."
+    },
+    {
+      "id": "m2-s7",
+      "title": "REA showed a simultaneous weekly attention and commit surge",
+      "description": "The original slide reported 78,520 stars and 1,064 counted commits in one completed week.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-15",
+      "topics": [
+        "temporal"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "The original slide reported 78,520 stars and 1,064 counted commits in one completed week."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "1,064 from this slide and 1,165 from the later recount belong to different measurement versions. Do not silently replace or combine them. The chart alone does not establish meaningful work, sustained follow-up development, trust, or whether attention preceded development."
+    },
+    {
+      "id": "m3-s6",
+      "title": "The prototype organized evidence for newcomers",
+      "description": "The proposed flow takes an unfamiliar repository through relationship context, supporting evidence and review needs.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "ethan-website-findings/README.md",
+      "branch": "ethan/findings",
+      "commit": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/eb65d76ea2c7cad37421f4ad985240f8465ffe16/ethan-website-findings/README.md#finding-16",
+      "topics": [
+        "product"
+      ],
+      "author": "Ethan Kemeny",
+      "claims": [
+        "The proposed flow takes an unfamiliar repository through relationship context, supporting evidence and review needs."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "This slide describes a prototype goal, not a separately validated research finding or a guarantee that every feature is deployed."
+    },
+    {
+      "id": "contributors",
+      "title": "Contributor feature definitions",
+      "description": "Pure functions define substantive contributor counts, tenure, concentration, and cross-project fields. These richer columns are outside the packaged 11-input model.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "src/gh_signals/contributor_features.py",
+      "branch": "elizabeth/contributor-signals-work",
+      "commit": "a851b88096c27b30fa0b8ca2b112c25f860424b3",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/a851b88096c27b30fa0b8ca2b112c25f860424b3/src/gh_signals/contributor_features.py",
+      "topics": [
+        "contributors"
+      ],
+      "author": "Elizabeth Chanda",
+      "claims": [
+        "Pure functions define substantive contributor counts, tenure, concentration, and cross-project fields. These richer columns are outside the packaged 11-input model."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "Reference content was inspected; no teammate branch was merged or treated as a released model."
+    },
+    {
+      "id": "shared-api",
+      "title": "Shared model adapter contract",
+      "description": "Documents a shared Python assessment contract for CLI and website; the branch is a reference implementation.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "docs/model-adapter.md",
+      "branch": "darren/shared-pipeline-cli",
+      "commit": "988411fee2305a3fb695fd768cd44196ea0bc5d6",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/988411fee2305a3fb695fd768cd44196ea0bc5d6/docs/model-adapter.md",
+      "topics": [
+        "agent_usage"
+      ],
+      "author": "Darren Chen",
+      "claims": [
+        "Documents a shared Python assessment contract for CLI and website; the branch is a reference implementation."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "Reference content was inspected; no teammate branch was merged or treated as a released model."
+    },
+    {
+      "id": "labels",
+      "title": "Final team labels",
+      "description": "The supplied good and uncertain labels define the fitted model target. Dataset selection can influence held-out results.",
+      "repository_url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals",
+      "path": "data/repo_labels_final.csv",
+      "branch": "main",
+      "commit": "9180d7536f501db15b342b16705692a667ef126b",
+      "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/9180d7536f501db15b342b16705692a667ef126b/data/repo_labels_final.csv",
+      "topics": [
+        "label_selection"
+      ],
+      "author": "Team label dataset",
+      "claims": [
+        "The supplied good and uncertain labels define the fitted model target. Dataset selection can influence held-out results."
+      ],
+      "source_type": "methodology_research",
+      "availability": "inspected_at_commit",
+      "limitation": "Reference content was inspected; no teammate branch was merged or treated as a released model."
+    }
+  ],
+  "inspection": {
+    "main": "9180d7536f501db15b342b16705692a667ef126b",
+    "ethan_findings": "eb65d76ea2c7cad37421f4ad985240f8465ffe16",
+    "website": "582474c",
+    "policy": "Curated commit-pinned files; no remote branch scanning at assessment time."
+  }
+}

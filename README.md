@@ -1,165 +1,125 @@
-# GitHub Repository Trust Signals
+# Repository assessment
 
-> 💡 **Note for the team:** This is just a template. Update the above title with your AI Studio Challenge Project name. Remove all guidance notes and example text in this template and populate this README with your own content. You can work on this README throughout AI Studio, and get feedback from your AI Studio Coach and Challenge Advisor before finalizing it.  
+Install this local checkout as an isolated command with uv:
 
----
+    uv tool install .
+    repocheck python-hyper/h11 --saved
+    repocheck
 
-### 👥 **Team Members**
+Run the install command in the checkout once, then use repocheck from any directory. If the command is not on PATH, run uv tool update-shell and reopen your terminal. Python 3.13 or later is required and uv can manage it. No environment activation is needed. pipx install . is an alternative isolated route.
 
-**Example:**
+This implementation is on a review branch. Do not assume the team's remote main or hosted website already includes these changes.
 
-| Name             | GitHub Handle | Contribution                                                             |
-|------------------|---------------|--------------------------------------------------------------------------|
-| Ethan Kemeny | [@e-kemeny](https://github.com/e-kemeny) | Led exploratory data analysis (EDA) and temporal analysis across 166 GitHub repositories, evaluated maintenance counterexamples, and documented findings with charts in [PR #11](https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/pull/11). |
-| Vidal Bickersteth   | [@vidalb1](https://github.com/Vidalb1)   | Manages all Model evaluations and computed logistic regression on the 240+ finalized GitHub Repos and strong features identified, evaluated train test splits (80/20) and calculated precision, F1, and recall scores [M3 #19](https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/issues/19) [Microsoft 3B Project Board](https://github.com/orgs/Break-Through-Tech/projects/163/views/2)  |
-| Amina Hassan     | @aminahassan  | Data preprocessing, feature engineering, data validation                 |
-| Priya Mehta      | @pmehta       | Model selection, hyperparameter tuning, model training and optimization  |
-| Chris Park       | @chrispark    | Model evaluation, performance analysis, results interpretation           |
+## Use the tool
 
----
+    repocheck OWNER/REPO
+    repocheck https://github.com/python-hyper/h11 --saved --tui
+    repocheck python-hyper/h11 --saved --section sources
+    repocheck openclaw/openclaw --saved --section activity --page 1
+    repocheck anthropics/skills --saved --json
 
-## 🎯 **Project Highlights**
+Bare repocheck opens repository entry in an interactive terminal. In the TUI, 1-6 select sections, N/Space and P move between pages, R assesses another repository, and Q quits. Resizing takes effect at the next keypress. Noninteractive calls never prompt. original-repo-detector remains an alias with --saved, --details, --section, --page, --features, --token, and --json compatibility.
 
-- Analyzed a fixed snapshot of 166 public GitHub repositories.
-- Tested repository age and time since the last push as potential trust signals using logistic regression.
-- Found that repository age became a weaker predictor after adding 30 older repositories selected for maintenance concerns.
+The default output gives identity, actual model result when available, a few observations, material limitations, and commands for deeper sections. A high or low score is a model result, not a command failure.
 
-- Developed a machine learning model using `[model type/technique]` to address `[challenge project task]`.
-- Achieved `[key metric or result]`, demonstrating `[value or impact]` for `[host company]`.
-- Generated actionable insights to inform business decisions at `[host company or stakeholders]`.
-- Implemented `[specific methodology]` to address industry constraints or expectations.
+The score reflects similarity to our known-good examples and does not guarantee safety. It is logistic regression agreement with the supplied good/uncertain labels. The preserved model is zara-label-agreement-v1. It ships with fitted training medians, scaling parameters, coefficients, intercept, and the 0.5 decision threshold. No user-side training is needed.
 
----
+## Saved and live data
 
-## 👩🏽‍💻 **Setup and Installation**
+--saved uses packaged feature rows and historical research without GitHub calls. The temporal 90-day observations end October 14, 2026 UTC; pilot dates and feature-availability times are preserved individually. Final-CSV collection times are unavailable. Training rows and held-out rows are labeled.
 
-<Please feel free to edit this as the project progresses>
+Live mode reads GitHub identity/provenance metadata, release-state evidence, and README change dates. It continues to use saved modeling rows when available. Automatic collection of all 11 model inputs for arbitrary repositories is pending. For unseen repositories, a partial prediction uses available basic metadata and lists every median-filled field. This sparse-input mode has not been evaluated. See [the live feature mapping](docs/live-feature-mapping.md).
 
-Ensure that [uv](https://docs.astral.sh/uv/getting-started/installation/) is installed and available. Check with `uv --version`.
+Supply new, definition-compatible measurements through --features FILE. The JSON object must contain repo, source, and features. Every declared feature must appear, using null for missing values. The model never infers a missing measurement from prose or a label.
 
-Create uv virtual environment and install dependencies:
+## Authentication
 
-```bash
-uv sync --frozen --all-extras --all-groups
-```
+Help, launch, and --saved require no token. Public metadata can work anonymously, subject to GitHub limits. Prefer GITHUB_TOKEN over --token to avoid placing credentials in command history.
 
-To update existing dependencies:
+PowerShell:
 
-```bash
-uv sync -U --all-extras --all-groups
-```
+    $env:GITHUB_TOKEN = "YOUR_TOKEN"
+    repocheck python-hyper/h11
 
-### Code Quality
+macOS/Linux:
 
-Format, lint, and type check (works for notebooks as well):
+    export GITHUB_TOKEN="YOUR_TOKEN"
+    repocheck python-hyper/h11
 
-```bash
-uv run ruff format && uv run ruff check --fix && uv run ty check
-```
+Credentials are kept out of reports and source. Never commit environment files.
 
-### Testing
+## Local website
 
-Run tests:
+The website preserves Elizabeth's design, charts, and relationship map. Its model panel shows the actual shared Python result, feature contributions, availability, model version, and evidence.
 
-```bash
-uv run pytest
-```
+In one terminal:
 
-### GitHub API Token
+    repocheck-web
 
-This is optional but recommended. The [GitHub API client](src/gh_signals/github_client.py) can be provided authentication with your GitHub account for higher rate limits. There are a few options to do this:
-- (Recommended) Install the [GH CLI](https://cli.github.com/) and run `gh auth token`
-- Set a `GITHUB_TOKEN` environment variable
-  - Go to [New fine-grained personal access token](https://github.com/settings/personal-access-tokens/new)
-  - Name, description, expiration can be anything. Owner should be your account
-  - Set Repository access to "Public repositories" and no permissions
-  - Generate token
-  - Copy and set it as an [environment variable](https://en.wikipedia.org/wiki/Environment_variable) on your system
+In a second terminal:
 
-**Important**: NEVER commit, include in a notebook, or share your token!
+    cd website
+    npm ci
+    npm run dev
 
----
+Open the localhost URL printed by Vite. /api requests proxy to the Python server on 127.0.0.1:8765. Packaged historical evidence is selected by default for a reproducible demo. The live checkbox option updates metadata and release evidence, not all model features. For hosting, route /api to this Python service in the deployment environment. No deployment was performed.
 
-## 🏗️ **Project Overview**
+## Sources and backend
 
-This Microsoft-sponsored Break Through Tech AI Studio project investigates which signals help developers assess the trustworthiness of public GitHub repositories. We study repository activity, maintenance history, and other public GitHub data to identify signals that can support an assessment and give developers evidence they can inspect.
+Sources preserves pinned manifests and relationship maps and links relevant commit-pinned research. Methodology explains the studies and approach. The central registry can be updated without editing renderers. Research references are context, historical examples are labeled, and live evidence is identified separately.
 
-- How this project is connected to the Break Through Tech AI Program
-- Your AI Studio host company and the project objective and scope
-- The real-world significance of the problem and the potential impact of your work
+The backend reads GitHub fork/template metadata and README commit dates. Documentation relationships use saved reviewed README excerpts with pinned links. It never downloads or executes repository code. The CLI, TUI, and website call one Python assessment function.
 
----
+See [source maintenance](docs/research-sources.md) for registry updates and explicit local reference verification.
 
-## 📊 **Data Exploration**
+## Agents and output
 
-For the preliminary activity analysis, we used a fixed snapshot of 166 public GitHub repositories: 112 known-good repositories and 54 comparison examples. The comparison group included 30 older repositories selected for maintenance concerns. We checked for duplicate repositories and missing metadata, then compared repository age and time since the last push across groups.
+    repocheck python-hyper/h11 --saved --terse
 
-* The dataset(s) used: origin, format, size, type of data
-* Data exploration and preprocessing approaches
-* Insights from your Exploratory Data Analysis (EDA)
-* Challenges and assumptions when working with the dataset(s)
+Use --terse for a one-line assessment and --json for the full structured report.
+Combine --json --terse for a single JSON line with the repository, status, score, predicted label, dataset role, and missing inputs.
 
-**Potential visualizations to include:**
+    repocheck python-hyper/h11 --saved --json
+    repocheck python-hyper/h11 --saved --section score
+    repocheck python-hyper/h11 --saved --section sources
 
-* Plots, charts, heatmaps, feature visualizations, sample dataset images
+--json emits schema version 1.0 and the complete assessment, references, coverage, and next commands on stdout. Diagnostics go to stderr. Exit 0 means available assessment, 3 partial/unscored evidence, 1 execution/input failure, 2 command syntax/no repository noninteractively, and 4 GitHub 404/private/inaccessible.
 
----
+See [the shared API and JSON contract](docs/assessment-contract.md). Python callers use gh_signals.assessment.assess_repository. Website callers use POST /api/assessment with repo and saved fields, plus optional feature_document. A token can be supplied in X-GitHub-Token or the server environment.
 
-## 🧠 **Model Development**
+## Windows launch and standalone builds
 
-We used logistic regression to test repository age and time since the last push as potential trust signals. We compared model performance across dataset versions to see how adding older repositories with maintenance concerns affected the results. This was a preliminary test of those two signals.
+[Open-RepoCheck.cmd](packaging/Open-RepoCheck.cmd) launches an installed command or adjacent standalone executable and keeps errors visible. It requires an installed command or a built executable. The [build guide](docs/windows-build.md) provides the reproducible PyInstaller configuration. A standalone build must be verified on the target OS before sharing.
 
-* Model(s) used (e.g., CNN with transfer learning, regression models)
-* Feature selection and Hyperparameter tuning strategies
-* Training setup (e.g., % of data for training/validation, evaluation metric, baseline performance)
+## Developer setup
 
+    uv sync --locked --all-groups
+    uv run pytest
+    uv run ruff format --check src tests tools packaging/entry.py
+    uv run ruff check src tests tools packaging/entry.py
+    uv run ty check src tests tools packaging/entry.py
 
----
+The existing notebooks have additional research dependencies and diagnostics outside the runtime source. Keep unrelated notebook changes out of this implementation.
 
-## 📈 **Results & Key Findings**
+## Final demo in 30-60 seconds
 
-In a snapshot of 166 GitHub repositories, repository age looked like a strong predictor until we added 30 older repositories selected for maintenance concerns. Recent push activity showed promise, but we selected some comparison repositories because development had slowed or stopped. We need to test that signal on repositories selected independently of their activity.
+Open with this demo. Enlarge the terminal font until the back row can read the score. Start with the h11 summary, then open Sources and show one dependency declaration. Paste these pinned manifests into meeting chat before the demo ends: [httpcore](https://github.com/encode/httpcore/blob/d1e17c53993fb5f3bfafedcd5aaca52a7264f0ed/pyproject.toml) and [uvicorn](https://github.com/Kludex/uvicorn/blob/a382dad7c569484cb5e59ba423edf38c8b0b39aa/pyproject.toml).
 
-See the [dataset comparison chart in PR #11](https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/pull/11/files) (`research_milestone1/figures/dataset_versions.png`).
+    repocheck python-hyper/h11 --saved
+    repocheck python-hyper/h11 --saved --section score --page 1
+    repocheck python-hyper/h11 --saved --section sources --page 1
 
-**You might consider describing the following (as applicable):**
+Explain that h11 is a training example, the input row is saved, and its historical zero-count window is separate from final-CSV recency. Open a pinned dependency link. To show a disagreement on held-out data:
 
-* Performance metrics (e.g., Accuracy, F1 score, RMSE)
-* How your model performed
-* Insights from evaluating model fairness
+    repocheck anthropics/skills --saved --section score --page 1
 
-**Potential visualizations to include:**
+Model artifacts and evaluation describe one selected dataset and split. Missing release ages retain the evaluated median treatment. Uncertain labels do not assert maliciousness. Selected studies and uneven collection can limit generalization.
 
-* Confusion matrix, precision-recall curve, feature importance plot, prediction distribution, outputs from fairness or explainability tools
+Team repository: https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals
 
----
+Ethan's findings: https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/tree/ethan/findings/ethan-website-findings
 
-## 🚀 **Next Steps**
+Previously deployed website: https://original-repo-detector-microsoft-3b.vercel.app/
 
-- Validate time since the last push on a new set of repositories selected independently of their recent activity.
-- Include well-maintained repositories with infrequent pushes to test whether the model can distinguish stable projects from abandoned ones.
+The hosted website is separate from the local implementation on this branch.
 
-* What are some of the limitations of your model?
-* What would you do differently with more time/resources?
-* What additional datasets or techniques would you explore?
-
----
-
-## 📝 **License**
-
-Specify how your project can be used by others. Choose an appropriate license and link it here (e.g., MIT, Apache 2.0). Make sure your Challenge Advisor approves of the selected license type. 
-
-**Example:**
-This project is licensed under the MIT License.
-
----
-
-## 📄 **References** (Optional but encouraged)
-
-Cite relevant papers, articles, or resources that supported your project.
-
----
-
-## 🙏 **Acknowledgements** (Optional but encouraged)
-
-Thank your Challenge Advisor, host company representatives, TA, and others who supported your project.

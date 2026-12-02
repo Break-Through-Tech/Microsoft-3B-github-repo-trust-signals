@@ -227,3 +227,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Local web and verification outputs
+website/node_modules/
+website/dist/
+.verification*/

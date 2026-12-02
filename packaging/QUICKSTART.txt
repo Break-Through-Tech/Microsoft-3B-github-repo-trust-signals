@@ -1,0 +1,35 @@
+REPOCHECK | QUICK START (WINDOWS)
+
+1. Right-click the ZIP, choose Extract All, and open the extracted folder.
+2. Right-click empty space in that folder and choose Open in Terminal.
+3. Paste this command to open the offline demo:
+   .\repocheck.exe python-hyper/h11 --saved --tui
+
+The .exe is the app. That same app runs in two modes:
+  Offline (--saved): Uses bundled data. No internet or token needed.
+  Live (omit --saved): Requests current metadata from GitHub. Internet required.
+  For known repos, the score still uses the saved feature row. For unseen repos,
+  a partial prediction can use basic live metadata and training medians.
+
+To try live mode, double-click Open-RepoCheck.cmd and enter python-hyper/h11.
+In the offline demo, expect 62.2/100. Press 4 for Sources or Q to quit.
+
+COMMAND REFERENCE
+Start with .\repocheck.exe OWNER/REPO and add the options you want.
+A GitHub repository URL also works.
+
+(no flags)       Short live summary and commands for exploring further.
+--saved          Use bundled evidence offline.
+--tui            Open the interactive tabs. Running the app alone prompts for a repo.
+--terse          Print a one-line assessment.
+--json           Print the full structured report.
+--json --terse   Print compact JSON with the score, status, and missing inputs.
+--details        Print all detail sections in one report.
+--section NAME   Show score, activity, sources, findings, or methodology.
+--page N         Show page N of a detail section (start at 1).
+--features FILE  Score a supplied JSON row with the 11 expected model features.
+--token TOKEN    Authenticate live requests. Prefer the GITHUB_TOKEN environment variable.
+--help           List options and usage.
+
+TUI keys: 1 Summary | 2 Score | 3 Activity | 4 Sources | 5 Findings | 6 Methodology
+N or Space = next page | P = previous | R = another repo | Q = quit

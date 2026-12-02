@@ -1,0 +1,13 @@
+RepoCheck for macOS (source launcher)
+1. Install uv if needed: https://docs.astral.sh/uv/getting-started/installation/
+2. Extract the ZIP. Double-click Open-RepoCheck.command in the RepoCheck-Mac folder.
+3. First launch needs internet to install the Python runtime if needed and dependencies.
+   Later launches open the saved h11 demo offline. Expect 62.2/100. Press Q to quit.
+
+Terminal alternative: type cd followed by a space, drag the extracted folder into
+Terminal, and press Return. Then run one of these commands:
+  sh Open-RepoCheck.command
+  sh Open-RepoCheck.command python-hyper/h11 --saved --json --terse
+  sh Open-RepoCheck.command python-hyper/h11 --tui
+  sh Open-RepoCheck.command --help
+--saved uses bundled data; omit it for live GitHub metadata.
