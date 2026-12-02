@@ -4,7 +4,7 @@ I investigated how repository activity, popularity and project relationships can
 
 ## Use this folder
 
-Browse the ranked findings below. Copy images from `assets/` and use [`data/findings.json`](data/findings.json) for website implementation. Local paths in the JSON are relative to this folder root. Upload this extracted folder to GitHub so its images, notebook and code links are browsable.
+Browse the ranked findings below. Copy images from `assets/` and use [`data/findings.json`](data/findings.json) for website implementation. Local paths in the JSON are relative to this folder root.
 
 ## What to keep
 
@@ -37,7 +37,7 @@ Ranks reflect clarity, distinctiveness, evidence and overlap, not a ranking of s
 
 ## Source boundaries
 
-Code links are pinned to the two inspected branch commits. The paged CLI source is nested inside its committed ZIP and wheel; internal paths below are extraction locations, not standalone GitHub files. That branch predates the latest tabbed interface. The original M1 notebook is included as an upload with no verified GitHub source path. Some exact slide plotting routines remain unavailable.
+Code links are pinned to the two inspected branch commits. The paged CLI source is nested inside its committed ZIP and wheel; internal paths below are extraction locations, not standalone GitHub files. That branch predates the latest tabbed interface. The original M1 notebook is included under references/milestone-1-original.ipynb. Some exact slide plotting routines remain unavailable.
 
 The notebook and collectors were not run. Full frozen histories, collection caches and all historical inputs are not included. Saved observations describe their historical windows, not current repository status.
 
