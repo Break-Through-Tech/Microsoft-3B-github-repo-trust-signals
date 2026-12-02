@@ -1,0 +1,3842 @@
+{
+  "666ghj/bettafish": {
+    "values": [
+      40.0,
+      6.0,
+      322.0,
+      41.0,
+      5.59,
+      100.0,
+      0.01,
+      125.0,
+      0.0,
+      1.0,
+      862.0
+    ],
+    "evaluation_role": "training"
+  },
+  "666ghj/mirofish": {
+    "values": [
+      40.0,
+      3.0,
+      248.0,
+      15.0,
+      6.6,
+      100.0,
+      0.0,
+      29.0,
+      0.0,
+      1.0,
+      349.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "ailyproject/aily-blockly": {
+    "values": [
+      0.0,
+      110.0,
+      7.0,
+      7.0,
+      17.44,
+      100.0,
+      0.04,
+      8.0,
+      0.0,
+      1.0,
+      719.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "ajoberstar/gradle-git": {
+    "values": [
+      2958.0,
+      47.0,
+      3441.0,
+      19.0,
+      6.3,
+      92.0,
+      0.08,
+      39.0,
+      1.0,
+      1.0,
+      5403.0
+    ],
+    "evaluation_role": "training"
+  },
+  "aleab/toastify": {
+    "values": [
+      1377.0,
+      23.0,
+      2617.0,
+      6.0,
+      9.02,
+      47.0,
+      0.15,
+      6.0,
+      1.0,
+      1.0,
+      3451.0
+    ],
+    "evaluation_role": "training"
+  },
+  "angular/angular": {
+    "values": [
+      0.0,
+      726.0,
+      3.0,
+      371.0,
+      3.6,
+      100.0,
+      0.0,
+      8396.0,
+      0.0,
+      1.0,
+      4436.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "anoma/anoma": {
+    "values": [
+      215.0,
+      12.0,
+      261.0,
+      20.0,
+      8.16,
+      100.0,
+      0.02,
+      898.0,
+      0.0,
+      1.0,
+      2107.0
+    ],
+    "evaluation_role": "training"
+  },
+  "ansible/ansible": {
+    "values": [
+      0.0,
+      277.0,
+      8.0,
+      373.0,
+      2.92,
+      100.0,
+      0.0,
+      40032.0,
+      0.0,
+      1.0,
+      5362.0
+    ],
+    "evaluation_role": "training"
+  },
+  "anthropics/skills": {
+    "values": [
+      3.0,
+      0.0,
+      null,
+      16.0,
+      8.49,
+      100.0,
+      0.0,
+      61.0,
+      0.0,
+      0.0,
+      414.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "apache/airflow": {
+    "values": [
+      0.0,
+      128.0,
+      4.0,
+      412.0,
+      2.59,
+      100.0,
+      0.0,
+      42969.0,
+      0.0,
+      1.0,
+      4229.0
+    ],
+    "evaluation_role": "training"
+  },
+  "apache/spark": {
+    "values": [
+      0.0,
+      0.0,
+      null,
+      331.0,
+      1.5,
+      100.0,
+      0.0,
+      9.0,
+      0.0,
+      1.0,
+      4641.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "astral-sh/ruff": {
+    "values": [
+      0.0,
+      435.0,
+      5.0,
+      448.0,
+      19.36,
+      100.0,
+      0.0,
+      17281.0,
+      0.0,
+      1.0,
+      1554.0
+    ],
+    "evaluation_role": "training"
+  },
+  "astral-sh/uv": {
+    "values": [
+      0.0,
+      330.0,
+      7.0,
+      467.0,
+      24.25,
+      100.0,
+      0.0,
+      11319.0,
+      0.0,
+      1.0,
+      1134.0
+    ],
+    "evaluation_role": "training"
+  },
+  "astrid-runtime/book": {
+    "values": [
+      63.0,
+      0.0,
+      null,
+      2.0,
+      232.88,
+      32.0,
+      0.0,
+      4.0,
+      0.0,
+      1.0,
+      157.0
+    ],
+    "evaluation_role": "training"
+  },
+  "astrid-runtime/handbook": {
+    "values": [
+      63.0,
+      0.0,
+      null,
+      1.0,
+      175.98,
+      42.0,
+      0.0,
+      2.0,
+      0.0,
+      1.0,
+      157.0
+    ],
+    "evaluation_role": "training"
+  },
+  "astrid-runtime/sdk-js": {
+    "values": [
+      97.0,
+      2.0,
+      97.0,
+      1.0,
+      218.62,
+      37.0,
+      0.0,
+      15.0,
+      0.0,
+      1.0,
+      176.0
+    ],
+    "evaluation_role": "training"
+  },
+  "axios/axios": {
+    "values": [
+      0.0,
+      128.0,
+      1.0,
+      447.0,
+      9.12,
+      100.0,
+      0.0,
+      1606.0,
+      0.0,
+      1.0,
+      4466.0
+    ],
+    "evaluation_role": "training"
+  },
+  "azure/azure-cli": {
+    "values": [
+      0.0,
+      211.0,
+      7.0,
+      416.0,
+      1.32,
+      100.0,
+      0.14,
+      12517.0,
+      0.0,
+      1.0,
+      3932.0
+    ],
+    "evaluation_role": "training"
+  },
+  "azure/azure-functions-host": {
+    "values": [
+      5.0,
+      462.0,
+      41.0,
+      134.0,
+      4.16,
+      100.0,
+      0.15,
+      4389.0,
+      0.0,
+      1.0,
+      4073.0
+    ],
+    "evaluation_role": "training"
+  },
+  "azure/azure-sdk-for-js": {
+    "values": [
+      0.0,
+      4734.0,
+      0.0,
+      400.0,
+      1.62,
+      100.0,
+      0.12,
+      20631.0,
+      0.0,
+      1.0,
+      3303.0
+    ],
+    "evaluation_role": "training"
+  },
+  "azure/azure-sdk-for-python": {
+    "values": [
+      0.0,
+      5237.0,
+      1.0,
+      405.0,
+      1.64,
+      100.0,
+      0.11,
+      24980.0,
+      0.0,
+      1.0,
+      5313.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "azure/bicep": {
+    "values": [
+      0.0,
+      88.0,
+      3.0,
+      198.0,
+      4.39,
+      100.0,
+      0.19,
+      11455.0,
+      0.0,
+      1.0,
+      2372.0
+    ],
+    "evaluation_role": "training"
+  },
+  "bower/bower": {
+    "values": [
+      758.0,
+      38.0,
+      2121.0,
+      204.0,
+      8.33,
+      100.0,
+      0.12,
+      348.0,
+      0.0,
+      1.0,
+      5177.0
+    ],
+    "evaluation_role": "training"
+  },
+  "boykopovar/anyps5": {
+    "values": [
+      0.0,
+      5.0,
+      10.0,
+      412.0,
+      10.53,
+      100.0,
+      0.0,
+      10584.0,
+      0.0,
+      1.0,
+      98.0
+    ],
+    "evaluation_role": "training"
+  },
+  "burntsushi/ripgrep": {
+    "values": [
+      0.0,
+      75.0,
+      118.0,
+      436.0,
+      20.11,
+      100.0,
+      0.0,
+      585.0,
+      0.0,
+      1.0,
+      3896.0
+    ],
+    "evaluation_role": "training"
+  },
+  "caddyserver/caddy": {
+    "values": [
+      0.0,
+      140.0,
+      5.0,
+      451.0,
+      15.03,
+      100.0,
+      0.0,
+      2581.0,
+      0.0,
+      1.0,
+      4318.0
+    ],
+    "evaluation_role": "training"
+  },
+  "charmbracelet/bubbletea": {
+    "values": [
+      1.0,
+      83.0,
+      13.0,
+      159.0,
+      24.94,
+      100.0,
+      0.0,
+      716.0,
+      0.0,
+      1.0,
+      2495.0
+    ],
+    "evaluation_role": "training"
+  },
+  "cli/cli": {
+    "values": [
+      0.0,
+      210.0,
+      15.0,
+      381.0,
+      5.07,
+      100.0,
+      0.0,
+      3353.0,
+      0.0,
+      1.0,
+      2595.0
+    ],
+    "evaluation_role": "training"
+  },
+  "clickhouse/clickhouse": {
+    "values": [
+      0.0,
+      970.0,
+      17.0,
+      313.0,
+      5.5,
+      100.0,
+      0.0,
+      78477.0,
+      0.0,
+      1.0,
+      3813.0
+    ],
+    "evaluation_role": "training"
+  },
+  "cloudflare/computer": {
+    "values": [
+      5.0,
+      15.0,
+      5.0,
+      11.0,
+      16.87,
+      100.0,
+      0.03,
+      181.0,
+      0.0,
+      1.0,
+      158.0
+    ],
+    "evaluation_role": "training"
+  },
+  "cloudflare/moltworker": {
+    "values": [
+      226.0,
+      0.0,
+      null,
+      12.0,
+      5.85,
+      100.0,
+      0.02,
+      59.0,
+      0.0,
+      1.0,
+      287.0
+    ],
+    "evaluation_role": "training"
+  },
+  "coco-research/coco": {
+    "values": [
+      1.0,
+      16.0,
+      15.0,
+      7.0,
+      42.0,
+      15.0,
+      0.0,
+      308.0,
+      0.0,
+      1.0,
+      198.0
+    ],
+    "evaluation_role": "training"
+  },
+  "codebuffai/freebuff": {
+    "values": [
+      0.0,
+      9.0,
+      null,
+      33.0,
+      9.29,
+      100.0,
+      0.0,
+      483.0,
+      0.0,
+      1.0,
+      853.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "conventional-changelog-archived-repos/conventional-changelog-angular": {
+    "values": [
+      3741.0,
+      6.0,
+      3748.0,
+      2.0,
+      1.36,
+      48.0,
+      0.08,
+      0.0,
+      1.0,
+      0.0,
+      3973.0
+    ],
+    "evaluation_role": "training"
+  },
+  "conventional-changelog-archived-repos/conventional-changelog-cli": {
+    "values": [
+      3731.0,
+      5.0,
+      3838.0,
+      3.0,
+      13.67,
+      11.0,
+      0.0,
+      2.0,
+      1.0,
+      1.0,
+      3937.0
+    ],
+    "evaluation_role": "training"
+  },
+  "conventional-changelog-archived-repos/conventional-recommended-bump": {
+    "values": [
+      3741.0,
+      7.0,
+      3741.0,
+      4.0,
+      5.0,
+      10.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      4280.0
+    ],
+    "evaluation_role": "training"
+  },
+  "conventional-changelog-archived-repos/validate-commit-msg": {
+    "values": [
+      3379.0,
+      33.0,
+      3391.0,
+      29.0,
+      5.63,
+      100.0,
+      0.06,
+      61.0,
+      1.0,
+      1.0,
+      4084.0
+    ],
+    "evaluation_role": "training"
+  },
+  "curl/curl": {
+    "values": [
+      0.0,
+      99.0,
+      27.0,
+      410.0,
+      5.8,
+      100.0,
+      0.0,
+      222.0,
+      0.0,
+      1.0,
+      6080.0
+    ],
+    "evaluation_role": "training"
+  },
+  "date-fns/date-fns": {
+    "values": [
+      17.0,
+      127.0,
+      164.0,
+      394.0,
+      17.66,
+      100.0,
+      0.02,
+      1075.0,
+      0.0,
+      0.0,
+      4418.0
+    ],
+    "evaluation_role": "training"
+  },
+  "dbt-labs/dbt-core": {
+    "values": [
+      0.0,
+      378.0,
+      4.0,
+      382.0,
+      5.3,
+      100.0,
+      0.05,
+      null,
+      0.0,
+      1.0,
+      3897.0
+    ],
+    "evaluation_role": "training"
+  },
+  "deepspeedai/deepspeed": {
+    "values": [
+      0.0,
+      119.0,
+      11.0,
+      433.0,
+      8.54,
+      100.0,
+      0.05,
+      3497.0,
+      0.0,
+      1.0,
+      2483.0
+    ],
+    "evaluation_role": "training"
+  },
+  "denoland/deno": {
+    "values": [
+      15.0,
+      391.0,
+      20.0,
+      430.0,
+      15.58,
+      100.0,
+      0.0,
+      16554.0,
+      0.0,
+      1.0,
+      3101.0
+    ],
+    "evaluation_role": "training"
+  },
+  "django/django": {
+    "values": [
+      0.0,
+      0.0,
+      null,
+      394.0,
+      2.6,
+      100.0,
+      0.0,
+      10879.0,
+      0.0,
+      1.0,
+      5309.0
+    ],
+    "evaluation_role": "training"
+  },
+  "dotnet/aspnetcore": {
+    "values": [
+      0.0,
+      308.0,
+      0.0,
+      337.0,
+      3.33,
+      100.0,
+      0.0,
+      20592.0,
+      0.0,
+      1.0,
+      4627.0
+    ],
+    "evaluation_role": "training"
+  },
+  "dotnet/efcore": {
+    "values": [
+      0.0,
+      288.0,
+      0.0,
+      365.0,
+      4.29,
+      100.0,
+      0.12,
+      13361.0,
+      0.0,
+      1.0,
+      4674.0
+    ],
+    "evaluation_role": "training"
+  },
+  "dotnet/maui": {
+    "values": [
+      0.0,
+      153.0,
+      0.0,
+      386.0,
+      11.64,
+      100.0,
+      0.17,
+      12265.0,
+      0.0,
+      1.0,
+      2377.0
+    ],
+    "evaluation_role": "training"
+  },
+  "dotnet/roslyn": {
+    "values": [
+      0.0,
+      58.0,
+      1791.0,
+      267.0,
+      4.75,
+      100.0,
+      0.07,
+      39929.0,
+      0.0,
+      1.0,
+      4321.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "dotnet/runtime": {
+    "values": [
+      0.0,
+      189.0,
+      0.0,
+      317.0,
+      3.17,
+      100.0,
+      0.0,
+      49555.0,
+      0.0,
+      1.0,
+      2603.0
+    ],
+    "evaluation_role": "training"
+  },
+  "dotnet/sdk": {
+    "values": [
+      0.0,
+      254.0,
+      0.0,
+      301.0,
+      2.49,
+      100.0,
+      0.19,
+      35231.0,
+      0.0,
+      1.0,
+      3762.0
+    ],
+    "evaluation_role": "training"
+  },
+  "droninflight/dronin": {
+    "values": [
+      1988.0,
+      1.0,
+      238.0,
+      107.0,
+      1502.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      251.0
+    ],
+    "evaluation_role": "training"
+  },
+  "duckdb/duckdb": {
+    "values": [
+      0.0,
+      65.0,
+      20.0,
+      342.0,
+      10.27,
+      100.0,
+      0.0,
+      13609.0,
+      0.0,
+      1.0,
+      3059.0
+    ],
+    "evaluation_role": "training"
+  },
+  "ebony-vinyl/dsh-our-free-model": {
+    "values": [
+      0.0,
+      16.0,
+      2.0,
+      33.0,
+      37.15,
+      100.0,
+      0.0,
+      166.0,
+      0.0,
+      1.0,
+      47.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "elastic/elasticsearch": {
+    "values": [
+      0.0,
+      274.0,
+      8.0,
+      353.0,
+      3.0,
+      100.0,
+      0.0,
+      100914.0,
+      0.0,
+      1.0,
+      6119.0
+    ],
+    "evaluation_role": "training"
+  },
+  "encode/django-rest-framework": {
+    "values": [
+      0.0,
+      29.0,
+      34.0,
+      386.0,
+      4.26,
+      100.0,
+      0.08,
+      3205.0,
+      0.0,
+      1.0,
+      5732.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "encode/httpx": {
+    "values": [
+      260.0,
+      51.0,
+      704.0,
+      230.0,
+      8.46,
+      100.0,
+      0.0,
+      1293.0,
+      0.0,
+      1.0,
+      2777.0
+    ],
+    "evaluation_role": "training"
+  },
+  "encode/starlette": {
+    "values": [
+      4.0,
+      103.0,
+      17.0,
+      349.0,
+      8.82,
+      100.0,
+      0.0,
+      null,
+      0.0,
+      1.0,
+      3060.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "envoyproxy/envoy": {
+    "values": [
+      0.0,
+      299.0,
+      14.0,
+      381.0,
+      5.11,
+      100.0,
+      0.0,
+      27490.0,
+      0.0,
+      1.0,
+      3746.0
+    ],
+    "evaluation_role": "training"
+  },
+  "erddevcode/elrondjs": {
+    "values": [
+      2022.0,
+      0.0,
+      null,
+      2.0,
+      null,
+      0.0,
+      null,
+      1.0,
+      1.0,
+      1.0,
+      2208.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "evilhero/mylar": {
+    "values": [
+      2143.0,
+      0.0,
+      null,
+      38.0,
+      6.06,
+      100.0,
+      0.16,
+      11.0,
+      1.0,
+      1.0,
+      5175.0
+    ],
+    "evaluation_role": "training"
+  },
+  "explosion/spacy": {
+    "values": [
+      14.0,
+      140.0,
+      14.0,
+      388.0,
+      7.18,
+      100.0,
+      0.03,
+      3603.0,
+      0.0,
+      1.0,
+      4513.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "faker-js/faker": {
+    "values": [
+      4.0,
+      63.0,
+      88.0,
+      419.0,
+      13.46,
+      100.0,
+      0.08,
+      2947.0,
+      0.0,
+      1.0,
+      1768.0
+    ],
+    "evaluation_role": "training"
+  },
+  "fastapi/fastapi": {
+    "values": [
+      0.0,
+      346.0,
+      0.0,
+      456.0,
+      10.25,
+      100.0,
+      0.0,
+      3770.0,
+      0.0,
+      1.0,
+      2894.0
+    ],
+    "evaluation_role": "training"
+  },
+  "fastify/fastify": {
+    "values": [
+      3.0,
+      333.0,
+      8.0,
+      432.0,
+      12.24,
+      100.0,
+      0.0,
+      3521.0,
+      0.0,
+      1.0,
+      3695.0
+    ],
+    "evaluation_role": "training"
+  },
+  "filecoin-project/go-shared-types": {
+    "values": [
+      2518.0,
+      0.0,
+      null,
+      11.0,
+      null,
+      2.0,
+      0.0,
+      8.0,
+      1.0,
+      1.0,
+      2520.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "flutter/flutter": {
+    "values": [
+      0.0,
+      7.0,
+      1034.0,
+      382.0,
+      5.64,
+      100.0,
+      0.0,
+      51215.0,
+      0.0,
+      1.0,
+      4266.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "fmtlib/fmt": {
+    "values": [
+      2.0,
+      59.0,
+      3.0,
+      436.0,
+      8.37,
+      100.0,
+      0.05,
+      1383.0,
+      0.0,
+      1.0,
+      5086.0
+    ],
+    "evaluation_role": "training"
+  },
+  "foolcode/foolslide": {
+    "values": [
+      3266.0,
+      0.0,
+      null,
+      4.0,
+      1.77,
+      48.0,
+      0.12,
+      20.0,
+      1.0,
+      1.0,
+      5671.0
+    ],
+    "evaluation_role": "training"
+  },
+  "freecodecamp/freecodecamp": {
+    "values": [
+      0.0,
+      0.0,
+      null,
+      379.0,
+      9.67,
+      100.0,
+      0.0,
+      29823.0,
+      0.0,
+      1.0,
+      4339.0
+    ],
+    "evaluation_role": "training"
+  },
+  "freestylefly/awesome-gpt-image-2": {
+    "values": [
+      0.0,
+      0.0,
+      null,
+      4.0,
+      10.56,
+      100.0,
+      0.0,
+      5.0,
+      0.0,
+      1.0,
+      199.0
+    ],
+    "evaluation_role": "training"
+  },
+  "gathin23/cleanyourtv": {
+    "values": [
+      0.0,
+      12.0,
+      5.0,
+      445.0,
+      7.76,
+      100.0,
+      0.0,
+      2333.0,
+      0.0,
+      1.0,
+      24.0
+    ],
+    "evaluation_role": "training"
+  },
+  "getsentry/sentry": {
+    "values": [
+      0.0,
+      184.0,
+      12.0,
+      357.0,
+      9.2,
+      100.0,
+      0.01,
+      97251.0,
+      0.0,
+      1.0,
+      5915.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "ggml-org/llama.cpp": {
+    "values": [
+      0.0,
+      8068.0,
+      6.0,
+      447.0,
+      5.29,
+      100.0,
+      0.0,
+      11499.0,
+      0.0,
+      1.0,
+      1341.0
+    ],
+    "evaluation_role": "training"
+  },
+  "git/git": {
+    "values": [
+      0.0,
+      0.0,
+      null,
+      425.0,
+      2.24,
+      100.0,
+      0.0,
+      4.0,
+      0.0,
+      1.0,
+      6684.0
+    ],
+    "evaluation_role": "training"
+  },
+  "gohugoio/hugo": {
+    "values": [
+      0.0,
+      385.0,
+      14.0,
+      415.0,
+      10.71,
+      100.0,
+      0.0,
+      3623.0,
+      0.0,
+      1.0,
+      4877.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "golang/go": {
+    "values": [
+      0.0,
+      0.0,
+      null,
+      378.0,
+      6.91,
+      100.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      4466.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "grafana/grafana": {
+    "values": [
+      0.0,
+      661.0,
+      14.0,
+      372.0,
+      5.2,
+      100.0,
+      0.0,
+      73447.0,
+      0.0,
+      1.0,
+      4717.0
+    ],
+    "evaluation_role": "training"
+  },
+  "grpc/grpc": {
+    "values": [
+      0.0,
+      390.0,
+      3.0,
+      306.0,
+      4.01,
+      100.0,
+      0.05,
+      21019.0,
+      0.0,
+      1.0,
+      4355.0
+    ],
+    "evaluation_role": "training"
+  },
+  "hismax/redink": {
+    "values": [
+      133.0,
+      0.0,
+      null,
+      1.0,
+      5.41,
+      100.0,
+      0.03,
+      0.0,
+      0.0,
+      1.0,
+      350.0
+    ],
+    "evaluation_role": "training"
+  },
+  "home-assistant/core": {
+    "values": [
+      0.0,
+      1668.0,
+      1.0,
+      431.0,
+      2.35,
+      100.0,
+      0.0,
+      98251.0,
+      0.0,
+      1.0,
+      4802.0
+    ],
+    "evaluation_role": "training"
+  },
+  "huggingface/transformers": {
+    "values": [
+      0.0,
+      282.0,
+      4.0,
+      439.0,
+      4.8,
+      100.0,
+      0.0,
+      21269.0,
+      0.0,
+      1.0,
+      2934.0
+    ],
+    "evaluation_role": "training"
+  },
+  "hvdwolf/jexiftoolgui": {
+    "values": [
+      1081.0,
+      24.0,
+      1333.0,
+      27.0,
+      12.34,
+      48.0,
+      0.17,
+      174.0,
+      0.0,
+      1.0,
+      2734.0
+    ],
+    "evaluation_role": "training"
+  },
+  "hyperledger-archives/composer": {
+    "values": [
+      2629.0,
+      98.0,
+      null,
+      75.0,
+      2.25,
+      100.0,
+      0.02,
+      1802.0,
+      1.0,
+      1.0,
+      3574.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "hyperledger-archives/fabric": {
+    "values": [
+      3148.0,
+      1.0,
+      null,
+      68.0,
+      1.18,
+      100.0,
+      0.0,
+      864.0,
+      1.0,
+      1.0,
+      4066.0
+    ],
+    "evaluation_role": "training"
+  },
+  "hyperledger-archives/sawtooth-core": {
+    "values": [
+      1013.0,
+      0.0,
+      null,
+      74.0,
+      1.91,
+      100.0,
+      0.07,
+      1991.0,
+      1.0,
+      1.0,
+      3844.0
+    ],
+    "evaluation_role": "training"
+  },
+  "inavflights/inav": {
+    "values": [
+      253.0,
+      0.0,
+      null,
+      349.0,
+      null,
+      0.0,
+      null,
+      0.0,
+      0.0,
+      1.0,
+      251.0
+    ],
+    "evaluation_role": "training"
+  },
+  "ipfs/go-ipfs-posinfo": {
+    "values": [
+      1245.0,
+      1.0,
+      1265.0,
+      9.0,
+      0.4,
+      7.0,
+      0.29,
+      15.0,
+      1.0,
+      1.0,
+      3198.0
+    ],
+    "evaluation_role": "training"
+  },
+  "itsfatduck/optimizerduck": {
+    "values": [
+      0.0,
+      62.0,
+      34.0,
+      26.0,
+      23.26,
+      100.0,
+      0.02,
+      38.0,
+      0.0,
+      1.0,
+      375.0
+    ],
+    "evaluation_role": "training"
+  },
+  "joeseesun/opencli-skill": {
+    "values": [
+      215.0,
+      0.0,
+      null,
+      1.0,
+      12.81,
+      80.0,
+      0.0,
+      null,
+      0.0,
+      1.0,
+      239.0
+    ],
+    "evaluation_role": "training"
+  },
+  "jqlang/jq": {
+    "values": [
+      8.0,
+      16.0,
+      143.0,
+      246.0,
+      15.43,
+      100.0,
+      0.0,
+      750.0,
+      0.0,
+      1.0,
+      5227.0
+    ],
+    "evaluation_role": "training"
+  },
+  "junchao-cs/solarwm": {
+    "values": [
+      3.0,
+      0.0,
+      null,
+      1.0,
+      17.28,
+      55.0,
+      0.07,
+      0.0,
+      0.0,
+      1.0,
+      81.0
+    ],
+    "evaluation_role": "training"
+  },
+  "junegunn/fzf": {
+    "values": [
+      3.0,
+      87.0,
+      3.0,
+      314.0,
+      24.52,
+      100.0,
+      0.0,
+      701.0,
+      0.0,
+      1.0,
+      4766.0
+    ],
+    "evaluation_role": "training"
+  },
+  "jwplayer/jwplayer": {
+    "values": [
+      1274.0,
+      17.0,
+      3631.0,
+      65.0,
+      2.63,
+      100.0,
+      0.05,
+      2835.0,
+      1.0,
+      1.0,
+      4606.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "k1low/serverless-s3-sync": {
+    "values": [
+      313.0,
+      40.0,
+      715.0,
+      38.0,
+      2.49,
+      71.0,
+      0.24,
+      77.0,
+      1.0,
+      0.0,
+      3394.0
+    ],
+    "evaluation_role": "training"
+  },
+  "kubernetes-retired/kube-batch": {
+    "values": [
+      1573.0,
+      8.0,
+      2654.0,
+      65.0,
+      4.27,
+      100.0,
+      0.03,
+      588.0,
+      1.0,
+      1.0,
+      3420.0
+    ],
+    "evaluation_role": "training"
+  },
+  "kubernetes/kubernetes": {
+    "values": [
+      0.0,
+      827.0,
+      13.0,
+      354.0,
+      2.86,
+      100.0,
+      0.0,
+      66813.0,
+      0.0,
+      1.0,
+      4539.0
+    ],
+    "evaluation_role": "training"
+  },
+  "laravel/framework": {
+    "values": [
+      0.0,
+      990.0,
+      0.0,
+      372.0,
+      2.91,
+      100.0,
+      0.01,
+      18668.0,
+      0.0,
+      1.0,
+      5051.0
+    ],
+    "evaluation_role": "training"
+  },
+  "liamgvchi/gc-minimal-zine-poster": {
+    "values": [
+      89.0,
+      3.0,
+      89.0,
+      1.0,
+      22.47,
+      100.0,
+      0.01,
+      2.0,
+      0.0,
+      1.0,
+      121.0
+    ],
+    "evaluation_role": "training"
+  },
+  "lightgbm-org/lightgbm": {
+    "values": [
+      0.0,
+      35.0,
+      114.0,
+      347.0,
+      4.62,
+      100.0,
+      0.05,
+      3280.0,
+      0.0,
+      1.0,
+      3749.0
+    ],
+    "evaluation_role": "training"
+  },
+  "linkedin/rest.li": {
+    "values": [
+      111.0,
+      1.0,
+      3329.0,
+      126.0,
+      4.5,
+      100.0,
+      0.15,
+      834.0,
+      1.0,
+      1.0,
+      5093.0
+    ],
+    "evaluation_role": "training"
+  },
+  "llvm/llvm-project": {
+    "values": [
+      0.0,
+      165.0,
+      6.0,
+      368.0,
+      2.12,
+      100.0,
+      0.0,
+      111419.0,
+      0.0,
+      1.0,
+      3625.0
+    ],
+    "evaluation_role": "training"
+  },
+  "localstack/localstack": {
+    "values": [
+      232.0,
+      106.0,
+      257.0,
+      426.0,
+      13.46,
+      100.0,
+      0.0,
+      6811.0,
+      1.0,
+      1.0,
+      3667.0
+    ],
+    "evaluation_role": "training"
+  },
+  "lolner95/use-kimi-on-cursor": {
+    "values": [
+      147.0,
+      2.0,
+      147.0,
+      1.0,
+      7.5,
+      19.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      153.0
+    ],
+    "evaluation_role": "training"
+  },
+  "mdx-tom/gpt-5.6-instruct": {
+    "values": [
+      37.0,
+      5.0,
+      65.0,
+      4.0,
+      7.81,
+      100.0,
+      0.0,
+      null,
+      0.0,
+      1.0,
+      122.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/agent-framework": {
+    "values": [
+      0.0,
+      133.0,
+      3.0,
+      339.0,
+      5.61,
+      100.0,
+      0.0,
+      4130.0,
+      0.0,
+      1.0,
+      560.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/ai-for-beginners": {
+    "values": [
+      6.0,
+      0.0,
+      null,
+      93.0,
+      5.13,
+      100.0,
+      0.0,
+      352.0,
+      0.0,
+      1.0,
+      2078.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/autogen": {
+    "values": [
+      13.0,
+      98.0,
+      406.0,
+      443.0,
+      6.58,
+      100.0,
+      0.0,
+      2537.0,
+      0.0,
+      1.0,
+      1180.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/azure-pipelines-agent": {
+    "values": [
+      0.0,
+      325.0,
+      18.0,
+      253.0,
+      2.06,
+      100.0,
+      0.15,
+      2459.0,
+      0.0,
+      1.0,
+      3904.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "microsoft/bitnet": {
+    "values": [
+      106.0,
+      0.0,
+      null,
+      16.0,
+      10.71,
+      100.0,
+      0.0,
+      34.0,
+      0.0,
+      1.0,
+      827.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/fluentui": {
+    "values": [
+      0.0,
+      21193.0,
+      12.0,
+      383.0,
+      6.9,
+      100.0,
+      0.13,
+      18379.0,
+      0.0,
+      1.0,
+      3809.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/generative-ai-for-beginners": {
+    "values": [
+      8.0,
+      0.0,
+      null,
+      159.0,
+      1.86,
+      100.0,
+      0.0,
+      669.0,
+      0.0,
+      1.0,
+      1240.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "microsoft/graphrag": {
+    "values": [
+      8.0,
+      44.0,
+      33.0,
+      51.0,
+      9.45,
+      100.0,
+      0.0,
+      766.0,
+      0.0,
+      1.0,
+      958.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/kiota": {
+    "values": [
+      0.0,
+      183.0,
+      7.0,
+      146.0,
+      11.02,
+      100.0,
+      0.22,
+      6195.0,
+      0.0,
+      1.0,
+      2149.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/markitdown": {
+    "values": [
+      3.0,
+      24.0,
+      19.0,
+      134.0,
+      13.26,
+      100.0,
+      0.0,
+      297.0,
+      0.0,
+      1.0,
+      726.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/ml-for-beginners": {
+    "values": [
+      4.0,
+      0.0,
+      null,
+      146.0,
+      4.02,
+      100.0,
+      0.0,
+      517.0,
+      0.0,
+      1.0,
+      2078.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/monaco-editor": {
+    "values": [
+      5.0,
+      198.0,
+      46.0,
+      286.0,
+      11.27,
+      100.0,
+      0.05,
+      721.0,
+      0.0,
+      1.0,
+      3808.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/onnxruntime": {
+    "values": [
+      0.0,
+      90.0,
+      15.0,
+      403.0,
+      5.02,
+      100.0,
+      0.0,
+      17132.0,
+      0.0,
+      1.0,
+      2922.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/phicookbook": {
+    "values": [
+      8.0,
+      0.0,
+      null,
+      45.0,
+      7.34,
+      100.0,
+      0.09,
+      442.0,
+      0.0,
+      1.0,
+      916.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "microsoft/playwright": {
+    "values": [
+      0.0,
+      169.0,
+      5.0,
+      469.0,
+      14.59,
+      100.0,
+      0.0,
+      18444.0,
+      0.0,
+      1.0,
+      2552.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/powertoys": {
+    "values": [
+      0.0,
+      140.0,
+      4.0,
+      411.0,
+      16.14,
+      100.0,
+      0.0,
+      7436.0,
+      0.0,
+      1.0,
+      2750.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/promptflow": {
+    "values": [
+      22.0,
+      42.0,
+      669.0,
+      106.0,
+      10.01,
+      100.0,
+      0.04,
+      2428.0,
+      0.0,
+      1.0,
+      1229.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/semantic-kernel": {
+    "values": [
+      0.0,
+      283.0,
+      3.0,
+      445.0,
+      5.92,
+      100.0,
+      0.01,
+      5735.0,
+      0.0,
+      1.0,
+      1352.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/terminal": {
+    "values": [
+      0.0,
+      159.0,
+      38.0,
+      436.0,
+      10.82,
+      100.0,
+      0.0,
+      4579.0,
+      0.0,
+      1.0,
+      3378.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/typescript": {
+    "values": [
+      0.0,
+      221.0,
+      82.0,
+      344.0,
+      7.61,
+      100.0,
+      0.0,
+      15339.0,
+      0.0,
+      1.0,
+      4529.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "microsoft/typescript-tslint-plugin": {
+    "values": [
+      1684.0,
+      0.0,
+      null,
+      21.0,
+      6.44,
+      45.0,
+      0.11,
+      19.0,
+      1.0,
+      1.0,
+      3003.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/vscode": {
+    "values": [
+      0.0,
+      254.0,
+      0.0,
+      314.0,
+      4.46,
+      100.0,
+      0.0,
+      57839.0,
+      0.0,
+      1.0,
+      4085.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/web-dev-for-beginners": {
+    "values": [
+      1.0,
+      0.0,
+      null,
+      240.0,
+      6.02,
+      100.0,
+      0.0,
+      688.0,
+      0.0,
+      1.0,
+      2191.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoft/winget-cli": {
+    "values": [
+      0.0,
+      138.0,
+      50.0,
+      129.0,
+      14.64,
+      100.0,
+      0.11,
+      1776.0,
+      0.0,
+      1.0,
+      2673.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "microsoftgraph/msgraph-sdk-dotnet": {
+    "values": [
+      1.0,
+      273.0,
+      1.0,
+      70.0,
+      3.01,
+      100.0,
+      0.16,
+      978.0,
+      0.0,
+      1.0,
+      3904.0
+    ],
+    "evaluation_role": "training"
+  },
+  "microsoftgraph/msgraph-sdk-python": {
+    "values": [
+      1.0,
+      74.0,
+      1.0,
+      37.0,
+      6.35,
+      100.0,
+      0.11,
+      858.0,
+      0.0,
+      1.0,
+      1523.0
+    ],
+    "evaluation_role": "training"
+  },
+  "minio/kes": {
+    "values": [
+      532.0,
+      82.0,
+      608.0,
+      24.0,
+      3.78,
+      100.0,
+      0.19,
+      392.0,
+      1.0,
+      1.0,
+      2531.0
+    ],
+    "evaluation_role": "training"
+  },
+  "minio/minio": {
+    "values": [
+      270.0,
+      521.0,
+      390.0,
+      410.0,
+      7.37,
+      100.0,
+      0.0,
+      9877.0,
+      1.0,
+      1.0,
+      4318.0
+    ],
+    "evaluation_role": "training"
+  },
+  "minio/operator": {
+    "values": [
+      397.0,
+      147.0,
+      566.0,
+      145.0,
+      2.69,
+      100.0,
+      0.1,
+      1313.0,
+      1.0,
+      1.0,
+      2938.0
+    ],
+    "evaluation_role": "training"
+  },
+  "modelcontextprotocol/modelcontextprotocol": {
+    "values": [
+      1.0,
+      9.0,
+      105.0,
+      373.0,
+      5.07,
+      100.0,
+      0.0,
+      1219.0,
+      0.0,
+      1.0,
+      776.0
+    ],
+    "evaluation_role": "training"
+  },
+  "modelcontextprotocol/servers-archived": {
+    "values": [
+      531.0,
+      0.0,
+      null,
+      418.0,
+      1.81,
+      100.0,
+      0.04,
+      0.0,
+      1.0,
+      1.0,
+      531.0
+    ],
+    "evaluation_role": "training"
+  },
+  "mozilla-b2g/b2g": {
+    "values": [
+      3717.0,
+      0.0,
+      null,
+      78.0,
+      1.47,
+      100.0,
+      0.05,
+      278.0,
+      1.0,
+      1.0,
+      5302.0
+    ],
+    "evaluation_role": "training"
+  },
+  "mozilla-b2g/b2g-manifest": {
+    "values": [
+      3693.0,
+      0.0,
+      null,
+      54.0,
+      0.18,
+      100.0,
+      0.13,
+      313.0,
+      1.0,
+      0.0,
+      5302.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "mozilla-b2g/gaia": {
+    "values": [
+      3703.0,
+      0.0,
+      null,
+      253.0,
+      0.94,
+      100.0,
+      0.04,
+      24024.0,
+      1.0,
+      1.0,
+      5547.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "mozilla-b2g/moztt": {
+    "values": [
+      3975.0,
+      0.0,
+      null,
+      12.0,
+      1.94,
+      55.0,
+      0.15,
+      55.0,
+      1.0,
+      0.0,
+      5151.0
+    ],
+    "evaluation_role": "training"
+  },
+  "multiwiii/baseflight": {
+    "values": [
+      3961.0,
+      4.0,
+      237.0,
+      31.0,
+      null,
+      0.0,
+      null,
+      0.0,
+      0.0,
+      0.0,
+      251.0
+    ],
+    "evaluation_role": "training"
+  },
+  "nandhakishorm/laya": {
+    "values": [
+      0.0,
+      64.0,
+      0.0,
+      163.0,
+      11.15,
+      100.0,
+      0.0,
+      1015.0,
+      0.0,
+      1.0,
+      53.0
+    ],
+    "evaluation_role": "training"
+  },
+  "narkoz/hacker-scripts": {
+    "values": [
+      1556.0,
+      0.0,
+      null,
+      47.0,
+      7.53,
+      100.0,
+      0.01,
+      62.0,
+      0.0,
+      0.0,
+      4007.0
+    ],
+    "evaluation_role": "training"
+  },
+  "neovim/neovim": {
+    "values": [
+      0.0,
+      56.0,
+      32.0,
+      433.0,
+      14.01,
+      100.0,
+      0.0,
+      20295.0,
+      0.0,
+      1.0,
+      4666.0
+    ],
+    "evaluation_role": "training"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "values": [
+      0.0,
+      41.0,
+      89.0,
+      111.0,
+      9.45,
+      100.0,
+      0.0,
+      193.0,
+      0.0,
+      1.0,
+      345.0
+    ],
+    "evaluation_role": "training"
+  },
+  "nexu-io/html-anything": {
+    "values": [
+      0.0,
+      0.0,
+      null,
+      24.0,
+      10.5,
+      100.0,
+      0.03,
+      105.0,
+      0.0,
+      1.0,
+      183.0
+    ],
+    "evaluation_role": "training"
+  },
+  "nodejs/node": {
+    "values": [
+      0.0,
+      530.0,
+      13.0,
+      417.0,
+      3.25,
+      100.0,
+      0.0,
+      14170.0,
+      0.0,
+      1.0,
+      4366.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "numman-ali/openskills": {
+    "values": [
+      296.0,
+      9.0,
+      297.0,
+      2.0,
+      16.21,
+      100.0,
+      0.0,
+      2.0,
+      0.0,
+      1.0,
+      380.0
+    ],
+    "evaluation_role": "training"
+  },
+  "numpy/numpy": {
+    "values": [
+      0.0,
+      149.0,
+      30.0,
+      438.0,
+      2.55,
+      100.0,
+      0.0,
+      15221.0,
+      0.0,
+      1.0,
+      5901.0
+    ],
+    "evaluation_role": "training"
+  },
+  "ohmyzsh/ohmyzsh": {
+    "values": [
+      1.0,
+      0.0,
+      null,
+      399.0,
+      6.98,
+      100.0,
+      0.0,
+      3773.0,
+      0.0,
+      1.0,
+      6283.0
+    ],
+    "evaluation_role": "training"
+  },
+  "op7418/guizang-ppt-skill": {
+    "values": [
+      11.0,
+      1.0,
+      179.0,
+      3.0,
+      14.6,
+      100.0,
+      0.0,
+      3.0,
+      0.0,
+      1.0,
+      201.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "openai/symphony": {
+    "values": [
+      55.0,
+      4.0,
+      55.0,
+      9.0,
+      9.7,
+      100.0,
+      0.02,
+      64.0,
+      0.0,
+      1.0,
+      256.0
+    ],
+    "evaluation_role": "training"
+  },
+  "openai/whisper": {
+    "values": [
+      71.0,
+      13.0,
+      502.0,
+      84.0,
+      8.26,
+      100.0,
+      0.0,
+      124.0,
+      0.0,
+      1.0,
+      1515.0
+    ],
+    "evaluation_role": "training"
+  },
+  "openjdk/jdk": {
+    "values": [
+      0.0,
+      0.0,
+      null,
+      195.0,
+      3.56,
+      100.0,
+      0.0,
+      25.0,
+      0.0,
+      1.0,
+      2976.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "opensearch-project/opensearch": {
+    "values": [
+      0.0,
+      72.0,
+      41.0,
+      349.0,
+      4.53,
+      100.0,
+      0.0,
+      12119.0,
+      0.0,
+      1.0,
+      2110.0
+    ],
+    "evaluation_role": "training"
+  },
+  "osidemedia/higgsfield-ai-prompt-skill": {
+    "values": [
+      16.0,
+      86.0,
+      18.0,
+      2.0,
+      6.01,
+      100.0,
+      0.01,
+      104.0,
+      0.0,
+      1.0,
+      247.0
+    ],
+    "evaluation_role": "training"
+  },
+  "palantir/tslint": {
+    "values": [
+      2056.0,
+      136.0,
+      2293.0,
+      364.0,
+      6.77,
+      100.0,
+      0.07,
+      1838.0,
+      1.0,
+      1.0,
+      4855.0
+    ],
+    "evaluation_role": "training"
+  },
+  "pallets/click": {
+    "values": [
+      4.0,
+      31.0,
+      4.0,
+      408.0,
+      6.76,
+      100.0,
+      0.0,
+      1100.0,
+      0.0,
+      1.0,
+      4583.0
+    ],
+    "evaluation_role": "training"
+  },
+  "pallets/flask": {
+    "values": [
+      11.0,
+      38.0,
+      264.0,
+      398.0,
+      4.34,
+      100.0,
+      0.0,
+      1624.0,
+      0.0,
+      1.0,
+      6062.0
+    ],
+    "evaluation_role": "training"
+  },
+  "pallets/jinja": {
+    "values": [
+      513.0,
+      21.0,
+      614.0,
+      287.0,
+      6.26,
+      100.0,
+      0.02,
+      642.0,
+      0.0,
+      1.0,
+      5868.0
+    ],
+    "evaluation_role": "training"
+  },
+  "pandas-dev/pandas": {
+    "values": [
+      0.0,
+      126.0,
+      6.0,
+      413.0,
+      2.44,
+      100.0,
+      0.0,
+      30445.0,
+      0.0,
+      1.0,
+      5922.0
+    ],
+    "evaluation_role": "training"
+  },
+  "pola-rs/polars": {
+    "values": [
+      0.0,
+      272.0,
+      16.0,
+      444.0,
+      12.46,
+      100.0,
+      0.0,
+      14660.0,
+      0.0,
+      1.0,
+      2371.0
+    ],
+    "evaluation_role": "training"
+  },
+  "postgres/postgres": {
+    "values": [
+      0.0,
+      0.0,
+      null,
+      42.0,
+      3.73,
+      100.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      5894.0
+    ],
+    "evaluation_role": "training"
+  },
+  "powershell/powershell": {
+    "values": [
+      5.0,
+      227.0,
+      16.0,
+      371.0,
+      6.57,
+      100.0,
+      0.0,
+      8735.0,
+      0.0,
+      1.0,
+      3953.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "pre-commit/pre-commit": {
+    "values": [
+      0.0,
+      120.0,
+      28.0,
+      135.0,
+      15.35,
+      100.0,
+      0.05,
+      1063.0,
+      0.0,
+      1.0,
+      4625.0
+    ],
+    "evaluation_role": "training"
+  },
+  "prettier/prettier": {
+    "values": [
+      0.0,
+      148.0,
+      31.0,
+      432.0,
+      10.42,
+      100.0,
+      0.01,
+      10534.0,
+      0.0,
+      1.0,
+      3633.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "prometheus/prometheus": {
+    "values": [
+      0.0,
+      387.0,
+      5.0,
+      352.0,
+      6.14,
+      100.0,
+      0.0,
+      9292.0,
+      0.0,
+      1.0,
+      5099.0
+    ],
+    "evaluation_role": "training"
+  },
+  "protocolbuffers/protobuf": {
+    "values": [
+      0.0,
+      223.0,
+      54.0,
+      367.0,
+      4.41,
+      100.0,
+      0.0,
+      10392.0,
+      0.0,
+      1.0,
+      4459.0
+    ],
+    "evaluation_role": "training"
+  },
+  "psf/black": {
+    "values": [
+      6.0,
+      57.0,
+      31.0,
+      455.0,
+      14.13,
+      100.0,
+      0.0,
+      2064.0,
+      0.0,
+      1.0,
+      3162.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "psf/requests": {
+    "values": [
+      15.0,
+      19.0,
+      180.0,
+      400.0,
+      5.08,
+      100.0,
+      0.0,
+      1687.0,
+      0.0,
+      1.0,
+      5749.0
+    ],
+    "evaluation_role": "training"
+  },
+  "pydantic/pydantic": {
+    "values": [
+      0.0,
+      207.0,
+      5.0,
+      458.0,
+      9.31,
+      100.0,
+      0.0,
+      4340.0,
+      0.0,
+      1.0,
+      3477.0
+    ],
+    "evaluation_role": "training"
+  },
+  "pydantic/pydantic-ai": {
+    "values": [
+      0.0,
+      355.0,
+      6.0,
+      475.0,
+      6.71,
+      100.0,
+      0.0,
+      5076.0,
+      0.0,
+      1.0,
+      872.0
+    ],
+    "evaluation_role": "training"
+  },
+  "pytest-dev/pytest": {
+    "values": [
+      0.0,
+      85.0,
+      13.0,
+      381.0,
+      4.06,
+      100.0,
+      0.0,
+      6202.0,
+      0.0,
+      1.0,
+      4165.0
+    ],
+    "evaluation_role": "training"
+  },
+  "pytest-dev/pytest-incremental": {
+    "values": [
+      278.0,
+      0.0,
+      null,
+      4.0,
+      11.2,
+      8.0,
+      0.0,
+      4.0,
+      0.0,
+      1.0,
+      4302.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "python-attrs/attrs": {
+    "values": [
+      8.0,
+      27.0,
+      236.0,
+      188.0,
+      11.4,
+      100.0,
+      0.05,
+      657.0,
+      0.0,
+      1.0,
+      4305.0
+    ],
+    "evaluation_role": "training"
+  },
+  "python-hyper/h11": {
+    "values": [
+      564.0,
+      0.0,
+      null,
+      33.0,
+      4.69,
+      100.0,
+      0.15,
+      73.0,
+      0.0,
+      1.0,
+      3847.0
+    ],
+    "evaluation_role": "training"
+  },
+  "python-poetry/poetry": {
+    "values": [
+      0.0,
+      155.0,
+      51.0,
+      442.0,
+      13.31,
+      100.0,
+      0.04,
+      2618.0,
+      0.0,
+      1.0,
+      3177.0
+    ],
+    "evaluation_role": "training"
+  },
+  "python/cpython": {
+    "values": [
+      0.0,
+      0.0,
+      null,
+      356.0,
+      2.14,
+      100.0,
+      0.0,
+      65919.0,
+      0.0,
+      1.0,
+      3560.0
+    ],
+    "evaluation_role": "training"
+  },
+  "pytorch/pytorch": {
+    "values": [
+      0.0,
+      71.0,
+      13.0,
+      328.0,
+      3.44,
+      100.0,
+      0.0,
+      6678.0,
+      0.0,
+      1.0,
+      3741.0
+    ],
+    "evaluation_role": "training"
+  },
+  "quipnetwork/hashsigs-py": {
+    "values": [
+      6.0,
+      0.0,
+      null,
+      1.0,
+      399.04,
+      28.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      440.0
+    ],
+    "evaluation_role": "training"
+  },
+  "quipnetwork/hashsigs-rs": {
+    "values": [
+      6.0,
+      0.0,
+      null,
+      6.0,
+      243.61,
+      46.0,
+      0.02,
+      14.0,
+      0.0,
+      1.0,
+      600.0
+    ],
+    "evaluation_role": "training"
+  },
+  "quipnetwork/hashsigs-solidity": {
+    "values": [
+      6.0,
+      0.0,
+      null,
+      6.0,
+      329.53,
+      34.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      600.0
+    ],
+    "evaluation_role": "training"
+  },
+  "quipnetwork/hashsigs-ts": {
+    "values": [
+      592.0,
+      0.0,
+      null,
+      1.0,
+      360.71,
+      31.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      600.0
+    ],
+    "evaluation_role": "training"
+  },
+  "raga-ai-hub/ragaai-catalyst": {
+    "values": [
+      543.0,
+      19.0,
+      505.0,
+      26.0,
+      4.53,
+      100.0,
+      0.0,
+      104.0,
+      0.0,
+      1.0,
+      806.0
+    ],
+    "evaluation_role": "training"
+  },
+  "rails/rails": {
+    "values": [
+      0.0,
+      172.0,
+      6.0,
+      371.0,
+      2.56,
+      100.0,
+      0.0,
+      27524.0,
+      0.0,
+      1.0,
+      6787.0
+    ],
+    "evaluation_role": "training"
+  },
+  "react/react": {
+    "values": [
+      0.0,
+      137.0,
+      27.0,
+      410.0,
+      4.84,
+      100.0,
+      0.0,
+      13150.0,
+      0.0,
+      1.0,
+      4918.0
+    ],
+    "evaluation_role": "training"
+  },
+  "recommenders-team/recommenders": {
+    "values": [
+      5.0,
+      14.0,
+      686.0,
+      120.0,
+      6.6,
+      100.0,
+      0.05,
+      1242.0,
+      0.0,
+      1.0,
+      2974.0
+    ],
+    "evaluation_role": "training"
+  },
+  "redis/redis": {
+    "values": [
+      0.0,
+      164.0,
+      15.0,
+      381.0,
+      3.09,
+      100.0,
+      0.0,
+      4957.0,
+      0.0,
+      1.0,
+      6442.0
+    ],
+    "evaluation_role": "training"
+  },
+  "request/request": {
+    "values": [
+      2463.0,
+      0.0,
+      null,
+      269.0,
+      8.13,
+      100.0,
+      0.11,
+      644.0,
+      0.0,
+      1.0,
+      5770.0
+    ],
+    "evaluation_role": "training"
+  },
+  "riaevangelist/node-ipc": {
+    "values": [
+      63.0,
+      3.0,
+      77.0,
+      33.0,
+      6.7,
+      12.0,
+      0.08,
+      3.0,
+      0.0,
+      1.0,
+      1397.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "rpm-software-management/yum": {
+    "values": [
+      2047.0,
+      0.0,
+      null,
+      72.0,
+      1.55,
+      89.0,
+      0.09,
+      68.0,
+      1.0,
+      1.0,
+      4269.0
+    ],
+    "evaluation_role": "training"
+  },
+  "rust-lang/regex": {
+    "values": [
+      2.0,
+      3.0,
+      3114.0,
+      198.0,
+      7.45,
+      100.0,
+      0.11,
+      393.0,
+      0.0,
+      1.0,
+      4351.0
+    ],
+    "evaluation_role": "training"
+  },
+  "rust-lang/rust": {
+    "values": [
+      0.0,
+      157.0,
+      25.0,
+      442.0,
+      7.33,
+      100.0,
+      0.0,
+      75566.0,
+      0.0,
+      1.0,
+      5990.0
+    ],
+    "evaluation_role": "training"
+  },
+  "rustls/rustls": {
+    "values": [
+      0.0,
+      112.0,
+      27.0,
+      220.0,
+      8.23,
+      100.0,
+      0.07,
+      1939.0,
+      0.0,
+      1.0,
+      3843.0
+    ],
+    "evaluation_role": "training"
+  },
+  "saishackclub/projects-archive": {
+    "values": [
+      1213.0,
+      0.0,
+      null,
+      1.0,
+      null,
+      0.0,
+      null,
+      0.0,
+      1.0,
+      1.0,
+      1457.0
+    ],
+    "evaluation_role": "training"
+  },
+  "sansan0/trendradar": {
+    "values": [
+      5.0,
+      0.0,
+      null,
+      10.0,
+      2.55,
+      100.0,
+      0.0,
+      11.0,
+      0.0,
+      1.0,
+      561.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "scikit-learn/scikit-learn": {
+    "values": [
+      0.0,
+      51.0,
+      60.0,
+      407.0,
+      2.46,
+      100.0,
+      0.0,
+      14847.0,
+      0.0,
+      1.0,
+      5929.0
+    ],
+    "evaluation_role": "training"
+  },
+  "scipy/scipy": {
+    "values": [
+      0.0,
+      113.0,
+      80.0,
+      415.0,
+      2.5,
+      100.0,
+      0.01,
+      11980.0,
+      0.0,
+      1.0,
+      5725.0
+    ],
+    "evaluation_role": "training"
+  },
+  "semmle/securityexploits": {
+    "values": [
+      2643.0,
+      0.0,
+      null,
+      5.0,
+      5.08,
+      54.0,
+      0.06,
+      9.0,
+      1.0,
+      1.0,
+      3072.0
+    ],
+    "evaluation_role": "training"
+  },
+  "semmle/securityqueries": {
+    "values": [
+      2734.0,
+      0.0,
+      null,
+      7.0,
+      3.9,
+      27.0,
+      0.11,
+      6.0,
+      1.0,
+      1.0,
+      3053.0
+    ],
+    "evaluation_role": "training"
+  },
+  "seniorjoinu/ic-stable-memory": {
+    "values": [
+      1280.0,
+      5.0,
+      1313.0,
+      2.0,
+      3.91,
+      11.0,
+      0.27,
+      8.0,
+      0.0,
+      1.0,
+      1807.0
+    ],
+    "evaluation_role": "training"
+  },
+  "serde-rs/serde": {
+    "values": [
+      25.0,
+      322.0,
+      114.0,
+      180.0,
+      11.18,
+      100.0,
+      0.02,
+      791.0,
+      0.0,
+      1.0,
+      4745.0
+    ],
+    "evaluation_role": "training"
+  },
+  "seriouscache/uabe": {
+    "values": [
+      1335.0,
+      9.0,
+      1660.0,
+      3.0,
+      7.57,
+      100.0,
+      0.02,
+      2.0,
+      1.0,
+      0.0,
+      4083.0
+    ],
+    "evaluation_role": "training"
+  },
+  "shardeum/shardeum": {
+    "values": [
+      421.0,
+      0.0,
+      null,
+      44.0,
+      44.35,
+      100.0,
+      0.05,
+      326.0,
+      0.0,
+      1.0,
+      937.0
+    ],
+    "evaluation_role": "training"
+  },
+  "sharkdp/fd": {
+    "values": [
+      1.0,
+      47.0,
+      3.0,
+      218.0,
+      34.64,
+      100.0,
+      0.0,
+      813.0,
+      0.0,
+      1.0,
+      3471.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "shopify/dashing": {
+    "values": [
+      3752.0,
+      5.0,
+      4547.0,
+      34.0,
+      9.53,
+      100.0,
+      0.02,
+      48.0,
+      1.0,
+      1.0,
+      5227.0
+    ],
+    "evaluation_role": "training"
+  },
+  "siliconlabs/mltk": {
+    "values": [
+      446.0,
+      14.0,
+      951.0,
+      3.0,
+      7.75,
+      8.0,
+      0.25,
+      0.0,
+      1.0,
+      1.0,
+      1747.0
+    ],
+    "evaluation_role": "training"
+  },
+  "spinabot/brigade": {
+    "values": [
+      6.0,
+      80.0,
+      6.0,
+      8.0,
+      140.41,
+      100.0,
+      0.0,
+      122.0,
+      0.0,
+      1.0,
+      144.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "spinner-cash/launchtrail": {
+    "values": [
+      1606.0,
+      4.0,
+      1604.0,
+      1.0,
+      6.43,
+      7.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1666.0
+    ],
+    "evaluation_role": "training"
+  },
+  "spring-projects/spring-boot": {
+    "values": [
+      0.0,
+      360.0,
+      19.0,
+      363.0,
+      1.91,
+      100.0,
+      0.0,
+      405.0,
+      0.0,
+      1.0,
+      5135.0
+    ],
+    "evaluation_role": "training"
+  },
+  "sqlalchemy/sqlalchemy": {
+    "values": [
+      0.0,
+      209.0,
+      6.0,
+      405.0,
+      6.64,
+      100.0,
+      0.04,
+      359.0,
+      0.0,
+      1.0,
+      2905.0
+    ],
+    "evaluation_role": "training"
+  },
+  "sqlfluff/sqlfluff": {
+    "values": [
+      0.0,
+      144.0,
+      10.0,
+      431.0,
+      7.67,
+      100.0,
+      0.0,
+      4552.0,
+      0.0,
+      1.0,
+      2930.0
+    ],
+    "evaluation_role": "training"
+  },
+  "sveltejs/svelte": {
+    "values": [
+      1.0,
+      640.0,
+      15.0,
+      412.0,
+      14.7,
+      100.0,
+      0.0,
+      6976.0,
+      0.0,
+      1.0,
+      3642.0
+    ],
+    "evaluation_role": "training"
+  },
+  "syncthing/syncthing": {
+    "values": [
+      1.0,
+      490.0,
+      20.0,
+      351.0,
+      16.17,
+      100.0,
+      0.0,
+      2940.0,
+      0.0,
+      1.0,
+      4732.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "tailwindlabs/tailwindcss": {
+    "values": [
+      0.0,
+      309.0,
+      4.0,
+      361.0,
+      15.42,
+      100.0,
+      0.0,
+      3532.0,
+      0.0,
+      1.0,
+      3322.0
+    ],
+    "evaluation_role": "training"
+  },
+  "taisly/agent": {
+    "values": [
+      19.0,
+      5.0,
+      19.0,
+      1.0,
+      44.2,
+      11.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      152.0
+    ],
+    "evaluation_role": "training"
+  },
+  "tanstack/query": {
+    "values": [
+      3.0,
+      3001.0,
+      3.0,
+      462.0,
+      11.97,
+      100.0,
+      0.02,
+      4909.0,
+      0.0,
+      1.0,
+      2618.0
+    ],
+    "evaluation_role": "training"
+  },
+  "tensorflow/tensorflow": {
+    "values": [
+      0.0,
+      223.0,
+      249.0,
+      414.0,
+      2.59,
+      100.0,
+      0.0,
+      51445.0,
+      0.0,
+      1.0,
+      4021.0
+    ],
+    "evaluation_role": "training"
+  },
+  "tenstorrent/tensix-isa-simulator": {
+    "values": [
+      162.0,
+      0.0,
+      null,
+      3.0,
+      null,
+      0.0,
+      null,
+      0.0,
+      1.0,
+      1.0,
+      763.0
+    ],
+    "evaluation_role": "training"
+  },
+  "textualize/rich": {
+    "values": [
+      3.0,
+      177.0,
+      212.0,
+      268.0,
+      23.5,
+      100.0,
+      0.0,
+      872.0,
+      0.0,
+      1.0,
+      2557.0
+    ],
+    "evaluation_role": "training"
+  },
+  "the-virtual-brain/tvb-data": {
+    "values": [
+      747.0,
+      1.0,
+      2612.0,
+      5.0,
+      0.61,
+      28.0,
+      0.04,
+      2.0,
+      1.0,
+      1.0,
+      3479.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "thealgorithms/python": {
+    "values": [
+      8.0,
+      0.0,
+      null,
+      451.0,
+      4.41,
+      100.0,
+      0.0,
+      3611.0,
+      0.0,
+      1.0,
+      3769.0
+    ],
+    "evaluation_role": "training"
+  },
+  "tokio-rs/tokio": {
+    "values": [
+      0.0,
+      160.0,
+      19.0,
+      437.0,
+      8.96,
+      100.0,
+      0.0,
+      4187.0,
+      0.0,
+      1.0,
+      3713.0
+    ],
+    "evaluation_role": "training"
+  },
+  "torvalds/linux": {
+    "values": [
+      0.0,
+      0.0,
+      null,
+      null,
+      3.82,
+      100.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      5545.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "traefik/traefik": {
+    "values": [
+      0.0,
+      569.0,
+      0.0,
+      415.0,
+      10.38,
+      100.0,
+      0.0,
+      5792.0,
+      0.0,
+      1.0,
+      4076.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "typescript-eslint/typescript-eslint": {
+    "values": [
+      0.0,
+      410.0,
+      1.0,
+      441.0,
+      5.37,
+      100.0,
+      0.04,
+      5628.0,
+      0.0,
+      1.0,
+      2858.0
+    ],
+    "evaluation_role": "training"
+  },
+  "unicity-aos/aos-ce": {
+    "values": [
+      20.0,
+      18.0,
+      26.0,
+      4.0,
+      325.31,
+      26.0,
+      0.0,
+      160.0,
+      0.0,
+      1.0,
+      120.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "unicity-sphere/sphere-sdk-connect-example": {
+    "values": [
+      20.0,
+      0.0,
+      null,
+      2.0,
+      287.94,
+      33.0,
+      0.0,
+      30.0,
+      0.0,
+      0.0,
+      268.0
+    ],
+    "evaluation_role": "training"
+  },
+  "unionlabs/union": {
+    "values": [
+      108.0,
+      113.0,
+      287.0,
+      34.0,
+      18.86,
+      100.0,
+      0.0,
+      3128.0,
+      0.0,
+      1.0,
+      1273.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "usepa/teva-spot-gui": {
+    "values": [
+      138.0,
+      1.0,
+      2226.0,
+      2.0,
+      1.0,
+      6.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      2230.0
+    ],
+    "evaluation_role": "training"
+  },
+  "vitest-dev/vitest": {
+    "values": [
+      0.0,
+      468.0,
+      8.0,
+      458.0,
+      8.08,
+      100.0,
+      0.01,
+      4832.0,
+      0.0,
+      1.0,
+      1803.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "vllm-project/vllm": {
+    "values": [
+      0.0,
+      109.0,
+      8.0,
+      450.0,
+      3.92,
+      100.0,
+      0.0,
+      25017.0,
+      0.0,
+      1.0,
+      1370.0
+    ],
+    "evaluation_role": "training"
+  },
+  "vuejs/core": {
+    "values": [
+      5.0,
+      306.0,
+      5.0,
+      435.0,
+      5.91,
+      100.0,
+      0.01,
+      4527.0,
+      0.0,
+      1.0,
+      3073.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "wg/wrk": {
+    "values": [
+      2102.0,
+      0.0,
+      null,
+      1.0,
+      13.37,
+      100.0,
+      0.02,
+      0.0,
+      0.0,
+      1.0,
+      5348.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "xbuilderlab/cheat-on-content": {
+    "values": [
+      1.0,
+      0.0,
+      null,
+      15.0,
+      7.67,
+      100.0,
+      0.01,
+      26.0,
+      0.0,
+      1.0,
+      189.0
+    ],
+    "evaluation_role": "holdout"
+  },
+  "xj-it/three20": {
+    "values": [
+      4563.0,
+      0.0,
+      null,
+      54.0,
+      null,
+      0.0,
+      null,
+      0.0,
+      0.0,
+      1.0,
+      4539.0
+    ],
+    "evaluation_role": "training"
+  },
+  "xojs/tslint-xo": {
+    "values": [
+      1911.0,
+      5.0,
+      2791.0,
+      5.0,
+      21.0,
+      8.0,
+      0.0,
+      null,
+      1.0,
+      1.0,
+      3296.0
+    ],
+    "evaluation_role": "training"
+  },
+  "yuwen-cool/yuwen-publish-precheck": {
+    "values": [
+      33.0,
+      2.0,
+      55.0,
+      1.0,
+      10.52,
+      80.0,
+      0.06,
+      2.0,
+      0.0,
+      1.0,
+      118.0
+    ],
+    "evaluation_role": "training"
+  },
+  "zed-industries/zed": {
+    "values": [
+      0.0,
+      1322.0,
+      6.0,
+      481.0,
+      8.15,
+      100.0,
+      0.0,
+      27745.0,
+      0.0,
+      1.0,
+      2089.0
+    ],
+    "evaluation_role": "training"
+  },
+  "zhulinsen/daily_stock_analysis": {
+    "values": [
+      0.0,
+      38.0,
+      1.0,
+      133.0,
+      1.23,
+      100.0,
+      0.0,
+      780.0,
+      0.0,
+      1.0,
+      304.0
+    ],
+    "evaluation_role": "training"
+  },
+  "zmustafa/azuresupportagent": {
+    "values": [
+      8.0,
+      0.0,
+      null,
+      2.0,
+      5.22,
+      9.0,
+      0.22,
+      5.0,
+      0.0,
+      1.0,
+      150.0
+    ],
+    "evaluation_role": "training"
+  },
+  "zulip/zulip": {
+    "values": [
+      0.0,
+      132.0,
+      4.0,
+      405.0,
+      2.48,
+      100.0,
+      0.0,
+      17279.0,
+      0.0,
+      1.0,
+      4064.0
+    ],
+    "evaluation_role": "training"
+  }
+}

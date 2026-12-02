@@ -1,0 +1,997 @@
+{
+  "title": "Ethan\u2019s repository activity and temporal findings",
+  "intro": "I investigated how repository activity, popularity and project relationships can help people evaluate unfamiliar GitHub repositories. I tested misleading shortcuts, made measurement coverage explicit, and brought the evidence into a local implementation built on Elizabeth\u2019s repository detector.",
+  "ranking_basis": "Website clarity, distinctive contribution, support in supplied evidence, and overlap with other findings; not a ranking of scientific certainty.",
+  "findings": [
+    {
+      "id": "m3-s4",
+      "rank": 1,
+      "tier": "Must keep",
+      "milestone": 3,
+      "slide": 4,
+      "title": "Quiet repositories can still have documented downstream use",
+      "summary": "h11 and Rich had zero verified non-merge commits in the saved 90-day window, while other projects declared them as runtime dependencies.",
+      "explanation": "The six-candidate screen used a provisional limit of five non-merge commits. h11 and Rich passed with verified zeros. Ripgrep, regex, Flask and ML-For-Beginners already exceeded that limit with observed minima of 24, 7, 16 and 16. HTTPcore and Uvicorn declared h11; Typer declared Rich. This challenges the assumption that useful software must receive frequent commits.",
+      "limitation": "These are six selected cases. Zero measured non-merge commits does not mean zero development of every kind, abandonment, security, or current support. The 90-day UTC window is [2026-07-16T03:14:56.854050Z, 2026-10-14T03:14:56.854050Z).",
+      "keep_reason": "The clearest counterexample to a simplistic activity score.",
+      "images": [
+        "assets/m3-s4-quiet-repositories-can-still-have-documented-downstream-use-1.png"
+      ],
+      "preferred_images": [
+        "assets/activity-screen.png",
+        "assets/downstream-use.png"
+      ],
+      "alt_text": "Quiet repositories can still have documented downstream use. h11 and Rich had zero verified non-merge commits in the saved 90-day window, while other projects declared them as runtime dependencies.",
+      "source_deck": "Milestone 3 Presentation (2).pptx",
+      "code_reference": {
+        "status": "direct_method_and_saved_assets",
+        "references": [
+          {
+            "path": "research_milestone1/screening.py",
+            "purpose": "Coverage-aware exact and lower-bound counts",
+            "symbol": "count_cached_commits",
+            "line": 13,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/screening.py#L13"
+          },
+          {
+            "path": "research_milestone1/build_findings.py",
+            "purpose": "Verifies saved histories and creates activity/adoption figures",
+            "symbol": "main",
+            "line": 22,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/build_findings.py#L22"
+          },
+          {
+            "path": "research_milestone1/figures/activity_screen.png",
+            "purpose": "Saved screening chart",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/figures/activity_screen.png"
+          },
+          {
+            "path": "research_milestone1/figures/downstream_use.png",
+            "purpose": "Saved dependency chart",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/figures/downstream_use.png"
+          },
+          {
+            "path": "research_milestone1/test_screening.py",
+            "purpose": "Boundary, duplicate and missing-versus-zero checks",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/test_screening.py"
+          }
+        ],
+        "review_note": "Frozen-history and adoption caches are omitted from this GitHub export; review the method without claiming the checkout alone reproduces the observation."
+      }
+    },
+    {
+      "id": "m2-s4",
+      "rank": 2,
+      "tier": "Must keep",
+      "milestone": 2,
+      "slide": 4,
+      "title": "Counterexamples exposed the limits of repository age",
+      "summary": "Age separation fell from AUC 0.976 to 0.708 after 30 older maintenance counterexamples were added.",
+      "explanation": "At a fixed reference time, the original 106 repositories had age AUC 0.972. Adding 30 known-good repositories produced 136 repositories and age AUC 0.976. Adding 30 older maintenance counterexamples produced 166 and reduced age AUC to 0.708. Direction-independent push-recency AUC on the last cohort was 0.925. The strongest result is the stress test: a promising signal weakened under harder comparisons.",
+      "limitation": "These overlapping cohorts are not independent test sets. Maintenance counterexamples were deliberately activity-selected. The 0.925 comes from this slide image; do not substitute 0.931 from another slide/version. Recent pushes are not a universal maintenance or trust verdict.",
+      "keep_reason": "Shows research judgment and tests a misleading shortcut.",
+      "images": [
+        "assets/m2-s4-counterexamples-exposed-the-limits-of-repository-age-1.png"
+      ],
+      "preferred_images": [
+        "assets/m2-s4-counterexamples-exposed-the-limits-of-repository-age-1.png"
+      ],
+      "alt_text": "Counterexamples exposed the limits of repository age. Age separation fell from AUC 0.976 to 0.708 after 30 older maintenance counterexamples were added.",
+      "source_deck": "Milestone 2 Presentation (2).pptx",
+      "code_reference": {
+        "status": "direct_analysis_method",
+        "references": [
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "Builds original_106, expanded_good_136 and full_166 cohort comparisons",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "4. Does old = good survive harder examples?",
+            "cell_id": "5f4051d8",
+            "cell_position_1_based": 10
+          },
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "evaluate_signals computes raw and direction-independent AUC",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "3. Which individual clues separate our groups?",
+            "cell_id": "2381e57f",
+            "cell_position_1_based": 8
+          }
+        ],
+        "review_note": "Notebook outputs are cleared. The historical snapshot must be supplied. The archived CLI finding states recency AUC 0.931, while slide M2 S4 states 0.925; the code definition alone does not resolve that version discrepancy."
+      }
+    },
+    {
+      "id": "m2-s6",
+      "rank": 3,
+      "tier": "Must keep",
+      "milestone": 2,
+      "slide": 6,
+      "title": "Development after viral attention varied by project",
+      "summary": "OpenClaw had commits in all eight observed follow-up weeks; DeepSeek-R1 had commits in four.",
+      "explanation": "The original slide pairs weekly star gains with commit activity. The later standardized recount uses default-branch reachable non-merge commits, UTC committer dates and Sunday-start weeks. Its saved post-period median weekly counts are 1841.5 for OpenClaw and 1.5 for DeepSeek-R1. Show persistence within each project rather than ranking projects by raw commit volume.",
+      "limitation": "DeepSeek-R1 lacks a complete pre-peak baseline. Repository purpose and scale differ; panel scales differ. Stars measure attention and commit counts do not establish code quality, trust or causation. Later frozen-head recounts do not reconstruct historical branch state.",
+      "keep_reason": "An accessible visual explanation of why popularity alone is insufficient.",
+      "images": [
+        "assets/m2-s6-development-after-viral-attention-varied-by-project-1.png",
+        "assets/m2-s6-development-after-viral-attention-varied-by-project-2.png"
+      ],
+      "preferred_images": [
+        "assets/standardized-pilot-comparison.png"
+      ],
+      "alt_text": "Development after viral attention varied by project. OpenClaw had commits in all eight observed follow-up weeks; DeepSeek-R1 had commits in four.",
+      "source_deck": "Milestone 2 Presentation (2).pptx",
+      "code_reference": {
+        "status": "direct_historical_and_standardized_methods",
+        "references": [
+          {
+            "path": "research_milestone1/standardize_pilots.py",
+            "purpose": "Creation- and cutoff-aware weekly recount",
+            "symbol": "weekly_row",
+            "line": 40,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/standardize_pilots.py#L40"
+          },
+          {
+            "path": "research_milestone1/standardize_pilots.py",
+            "purpose": "Standardized comparison charts",
+            "symbol": "charts",
+            "line": 253,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/standardize_pilots.py#L253"
+          },
+          {
+            "path": "research_milestone1/figures/standardized_pilot_comparison.png",
+            "purpose": "Saved common-method comparison",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/figures/standardized_pilot_comparison.png"
+          },
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "Original paired attention and commit plots",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "11. Read the two timelines",
+            "cell_id": "dGUe9HET72BN",
+            "cell_position_1_based": 22
+          },
+          {
+            "path": "research_milestone1/test_pilot_methods.py",
+            "purpose": "Coverage and pilot-method checks",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/test_pilot_methods.py"
+          }
+        ],
+        "review_note": "Historical notebook plots and the subsequent standardized recount are distinct versions; the complete histories and pilot input tables are not bundled in this checkout."
+      }
+    },
+    {
+      "id": "m4-s5",
+      "rank": 4,
+      "tier": "Must keep",
+      "milestone": 4,
+      "slide": 5,
+      "title": "The export preserves unknown counts as unknown",
+      "summary": "For Ripgrep, the CLI records an observed minimum of 24 commits while keeping the exact count null.",
+      "explanation": "The screenshot shows activity_lower_bound: 24 and a measurement whose value is null, alongside coverage_status and the observation cutoff. h11\u2019s verified zero and Ripgrep\u2019s unknown exact count remain distinct. This preserves useful evidence without turning incomplete history into a fabricated count.",
+      "limitation": "This is an older saved CLI screenshot. The CSV records coverage; it does not itself contain Ripgrep\u2019s 24 lower bound, which is supported by the slide and activity figure. The example explains a representation, not a live API response.",
+      "keep_reason": "A concrete engineering contribution that makes the evidence usable.",
+      "images": [
+        "assets/m4-s5-the-export-preserves-unknown-counts-as-unknown-1.png"
+      ],
+      "preferred_images": [
+        "assets/m4-s5-the-export-preserves-unknown-counts-as-unknown-1.png"
+      ],
+      "alt_text": "The export preserves unknown counts as unknown. For Ripgrep, the CLI records an observed minimum of 24 commits while keeping the exact count null.",
+      "source_deck": "Milestone 4 Presentation (1).pptx",
+      "code_reference": {
+        "status": "direct_packaged_implementation",
+        "references": [
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Parses blank saved metric values as None; retains lower bound",
+            "symbol": "lookup",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/research.py",
+            "internal_line": 34,
+            "sha256": "60f2a81bf7b14544bcd137f9d393a9eb6aaa0ed8cc2d2899678b3434838e6417"
+          },
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Serializes the Detection dataclass including research",
+            "symbol": "Detection.to_dict",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/detect.py",
+            "internal_line": 36,
+            "sha256": "6a0d07f09875a1f00ce4e3963f48d5142f4e8a0d6f33149514d7351ea192d500"
+          },
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Prints structured JSON via result.to_dict()",
+            "symbol": "main",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/cli.py",
+            "internal_line": 62,
+            "sha256": "cc7813227b5b8730791cf4eced4042a3f57cdbf6ee299d3e33d9fa1d57ec9a5b"
+          },
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Stores Ripgrep blank exact value and lower bound 24",
+            "symbol": "activity and screen records",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/research_data.json",
+            "internal_line": 1391,
+            "sha256": "8f8e778c6acc3e409afbdf1db480873601656a76eb6f8ffa9fd5c341b3ed2798"
+          },
+          {
+            "path": "research_milestone1/screening.py",
+            "purpose": "Core exact versus lower-bound measurement contract",
+            "symbol": "count_cached_commits",
+            "line": 13,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/screening.py#L13"
+          }
+        ],
+        "review_note": "CLI files are inside the ZIP and wheel, not standalone GitHub paths. Download/extract or use the verified source copies in code_reference/cli/."
+      }
+    },
+    {
+      "id": "m3-s7",
+      "rank": 5,
+      "tier": "Must keep",
+      "milestone": 3,
+      "slide": 7,
+      "title": "Documented alternatives and recorded forks are different relationships",
+      "summary": "The provenance map distinguishes three documented OpenClaw relationships from one GitHub-recorded fork.",
+      "explanation": "OpenClaw is the reference project. Reviewed documentation describes HKUDS/nanobot as inspired by OpenClaw, NanoClaw as an alternative, and ZeroClaw through comparison. GitHub records Maxmount/hkuds-nanobot as a fork of HKUDS/nanobot. Dashed edges denote documented relationships; the solid edge denotes recorded fork metadata.",
+      "limitation": "Documentation does not prove code inheritance, originality, independent implementation or quality. A false fork flag alone does not prove original authorship. Pinned README and metadata artifacts are not bundled in the small source ZIP.",
+      "keep_reason": "Explains the tool\u2019s relationship context and avoids treating all related projects as clones.",
+      "images": [
+        "assets/m3-s7-documented-alternatives-and-recorded-forks-are-different-relationships-1.png"
+      ],
+      "preferred_images": [
+        "assets/provenance-map.png"
+      ],
+      "alt_text": "Documented alternatives and recorded forks are different relationships. The provenance map distinguishes three documented OpenClaw relationships from one GitHub-recorded fork.",
+      "source_deck": "Milestone 3 Presentation (2).pptx",
+      "code_reference": {
+        "status": "direct_method_and_saved_asset",
+        "references": [
+          {
+            "path": "research_milestone1/build_clone_findings.py",
+            "purpose": "Separates recorded forks from documented alternatives",
+            "symbol": "provenance_kind",
+            "line": 15,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/build_clone_findings.py#L15"
+          },
+          {
+            "path": "research_milestone1/build_clone_findings.py",
+            "purpose": "Reviews five-project provenance and builds chart",
+            "symbol": "main",
+            "line": 25,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/build_clone_findings.py#L25"
+          },
+          {
+            "path": "research_milestone1/figures/provenance_map.png",
+            "purpose": "Saved provenance map",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/figures/provenance_map.png"
+          },
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Packaged reviewed provenance records",
+            "symbol": "provenance",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/research_data.json",
+            "internal_line": 2,
+            "sha256": "8f8e778c6acc3e409afbdf1db480873601656a76eb6f8ffa9fd5c341b3ed2798"
+          },
+          {
+            "path": "research_milestone1/test_clone_provenance.py",
+            "purpose": "Provenance classification checks",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/test_clone_provenance.py"
+          }
+        ],
+        "review_note": "The chart and method are available; the full pinned README/raw provenance evidence remains in the larger handoff."
+      }
+    },
+    {
+      "id": "m3-s5",
+      "rank": 6,
+      "tier": "Keep if space allows",
+      "milestone": 3,
+      "slide": 5,
+      "title": "Daily timing conclusions depend on day boundaries",
+      "summary": "Re-binning the same REA commits into UTC\u221212, UTC and UTC+14 changes the daily curve.",
+      "explanation": "Branch history, timestamps and merge policy stay fixed while hypothetical calendar boundaries change. This sensitivity check shows why an apparent daily lead or lag between attention and development needs aligned, verified time bins.",
+      "limitation": "These zones are illustrative scenarios, not verified star-history API boundaries or an uncertainty interval. No estimated star-to-commit lag or causal ordering is established.",
+      "keep_reason": "A distinctive methodological finding with a direct visual demonstration.",
+      "images": [
+        "assets/m3-s5-daily-timing-conclusions-depend-on-day-boundaries-1.png"
+      ],
+      "preferred_images": [
+        "assets/m3-s5-daily-timing-conclusions-depend-on-day-boundaries-1.png"
+      ],
+      "alt_text": "Daily timing conclusions depend on day boundaries. Re-binning the same REA commits into UTC\u221212, UTC and UTC+14 changes the daily curve.",
+      "source_deck": "Milestone 3 Presentation (2).pptx",
+      "code_reference": {
+        "status": "direct_method_and_saved_asset",
+        "references": [
+          {
+            "path": "research_milestone1/analyze_rea_daily.py",
+            "purpose": "Rebins non-merge commits using hypothetical timezone offsets",
+            "symbol": "utc_counts",
+            "line": 40,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/analyze_rea_daily.py#L40"
+          },
+          {
+            "path": "research_milestone1/analyze_rea_daily.py",
+            "purpose": "Builds native-bin and sensitivity charts",
+            "symbol": "charts",
+            "line": 157,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/analyze_rea_daily.py#L157"
+          },
+          {
+            "path": "research_milestone1/figures/rea_boundary_sensitivity.png",
+            "purpose": "Saved sensitivity chart",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/figures/rea_boundary_sensitivity.png"
+          },
+          {
+            "path": "research_milestone1/test_rea_alignment.py",
+            "purpose": "Source-week validation and timezone boundary checks",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/test_rea_alignment.py"
+          }
+        ],
+        "review_note": "This tests assumptions rather than establishing the star source timezone or a causal lag."
+      }
+    },
+    {
+      "id": "m1-s8",
+      "rank": 7,
+      "tier": "Keep if space allows",
+      "milestone": 1,
+      "slide": 8,
+      "title": "Several popularity metrics repeat the same information",
+      "summary": "Fork count and network count had a displayed correlation of 1.00; other popularity counts were also strongly correlated.",
+      "explanation": "The heatmap reports pairwise correlations among stars, forks, subscribers and network size. Off-diagonal values among the other popularity counts are about 0.75\u20130.81. Treating each as an independent endorsement can overstate how much distinct evidence is available.",
+      "limitation": "A displayed correlation of 1.00 is rounded and sample-specific. Correlation does not automatically determine which inputs a model should remove.",
+      "keep_reason": "Compact explanation of feature redundancy.",
+      "images": [
+        "assets/m1-s8-several-popularity-metrics-repeat-the-same-information-1.png"
+      ],
+      "preferred_images": [
+        "assets/m1-s8-several-popularity-metrics-repeat-the-same-information-1.png"
+      ],
+      "alt_text": "Several popularity metrics repeat the same information. Fork count and network count had a displayed correlation of 1.00; other popularity counts were also strongly correlated.",
+      "source_deck": "Milestone 1 Presentation (2).pptx",
+      "code_reference": {
+        "status": "original_correlation_method_found_slide_subset_not_found",
+        "references": [
+          {
+            "path": "references/milestone-1-original.ipynb",
+            "url": "references/milestone-1-original.ipynb",
+            "source_type": "uploaded_notebook",
+            "library_file_id": "libfile_b2486f7b12fc8191875c413498b67587",
+            "cell_position_1_based": 36,
+            "cell_id": "cdaa32ed",
+            "purpose": "Original numeric-signal correlation heatmap",
+            "github_location": null
+          },
+          {
+            "path": "references/milestone-1-original.ipynb",
+            "url": "references/milestone-1-original.ipynb",
+            "source_type": "uploaded_notebook",
+            "library_file_id": "libfile_b2486f7b12fc8191875c413498b67587",
+            "cell_position_1_based": 34,
+            "cell_id": "de50884b",
+            "purpose": "Defines numeric_signals including popularity columns",
+            "github_location": null
+          },
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "popularity_columns, popularity_corr and correlation heatmap",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "6. Are we measuring owner identity or counting popularity twice?",
+            "cell_id": "77560094",
+            "cell_position_1_based": 14
+          }
+        ],
+        "review_note": "The original notebook computes a full numeric-signal correlation matrix on the 106-repository metadata. The slide displays a four-feature subset; its dedicated subset-rendering code is not in this upload."
+      }
+    },
+    {
+      "id": "m1-s5",
+      "rank": 8,
+      "tier": "Keep if space allows",
+      "milestone": 1,
+      "slide": 5,
+      "title": "The original labels were strongly imbalanced by age",
+      "summary": "The original sample had 48 good repositories and no uncertain repositories in the 10+ year age group.",
+      "explanation": "The 106-repository age distribution was: under 2 years, 4 good and 18 uncertain; 2\u20135 years, 8 good and 5 uncertain; 5\u201310 years, 22 good and 1 uncertain; 10+ years, 48 good and 0 uncertain. This helps explain why age looked so strong in the first baseline.",
+      "limitation": "This is the original cohort, not the later 166- or 240-repository dataset. No within-group AUC can be estimated where one class is absent.",
+      "keep_reason": "Provides the visual explanation behind the counterexample stress test.",
+      "images": [
+        "assets/m1-s5-the-original-labels-were-strongly-imbalanced-by-age-1.png"
+      ],
+      "preferred_images": [
+        "assets/m1-s5-the-original-labels-were-strongly-imbalanced-by-age-1.png"
+      ],
+      "alt_text": "The original labels were strongly imbalanced by age. The original sample had 48 good repositories and no uncertain repositories in the 10+ year age group.",
+      "source_deck": "Milestone 1 Presentation (2).pptx",
+      "code_reference": {
+        "status": "original_inputs_context_found_plot_method_still_missing",
+        "references": [
+          {
+            "path": "references/milestone-1-original.ipynb",
+            "url": "references/milestone-1-original.ipynb",
+            "source_type": "uploaded_notebook",
+            "library_file_id": "libfile_b2486f7b12fc8191875c413498b67587",
+            "cell_position_1_based": 33,
+            "cell_id": "YYCyAqLXnG1y",
+            "purpose": "Original 106-repository age measurements",
+            "github_location": null
+          },
+          {
+            "path": "references/milestone-1-original.ipynb",
+            "url": "references/milestone-1-original.ipynb",
+            "source_type": "uploaded_notebook",
+            "library_file_id": "libfile_b2486f7b12fc8191875c413498b67587",
+            "cell_position_1_based": 30,
+            "cell_id": "b08a65a6",
+            "purpose": "Saved original label counts",
+            "github_location": null
+          },
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "pd.cut age groups and class-count crosstab",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "5. Compare repositories of roughly similar ages",
+            "cell_id": "93c44422",
+            "cell_position_1_based": 12
+          },
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "original_106 cohort filter is defined here",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "4. Does old = good survive harder examples?",
+            "cell_id": "5f4051d8",
+            "cell_position_1_based": 10
+          }
+        ],
+        "review_note": "The uploaded notebook supplies original age/label context but no age-group crosstab or pd.cut code. The later notebook remains a related method reference rather than an exact original slide reproduction."
+      }
+    },
+    {
+      "id": "m2-s5",
+      "rank": 9,
+      "tier": "Keep if space allows",
+      "milestone": 2,
+      "slide": 5,
+      "title": "Signals behaved differently across repository age groups",
+      "summary": "In the expanded sample, recent pushes and open issue counts separated the 2\u20135 year groups more clearly than stars or forks.",
+      "explanation": "The expanded-cohort heatmap shows raw AUC. For 2\u20135 years, days_since_push is 0.19, equivalent to direction-independent separation 0.81; open issues is 0.79 and stars/forks are about 0.62. Values below 0.5 may indicate useful separation in the reverse direction.",
+      "limitation": "The Milestone 1 heatmap uses direction-independent AUC, while this heatmap uses raw AUC. Do not compare their colors directly. Age buckets still contain selection effects and small samples. Open issue counts do not establish issue quality or responsiveness.",
+      "keep_reason": "Adds context when the website has room for deeper signal analysis.",
+      "images": [
+        "assets/m2-s5-signals-behaved-differently-across-repository-age-groups-1.png"
+      ],
+      "preferred_images": [
+        "assets/m2-s5-signals-behaved-differently-across-repository-age-groups-1.png"
+      ],
+      "alt_text": "Signals behaved differently across repository age groups. In the expanded sample, recent pushes and open issue counts separated the 2\u20135 year groups more clearly than stars or forks.",
+      "source_deck": "Milestone 2 Presentation (2).pptx",
+      "code_reference": {
+        "status": "direct_analysis_method",
+        "references": [
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "Age-stratified signal evaluation and raw_auc heatmap",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "5. Compare repositories of roughly similar ages",
+            "cell_id": "93c44422",
+            "cell_position_1_based": 12
+          }
+        ],
+        "review_note": "This code explicitly pivots raw_auc. Do not reinterpret its color scale as direction-independent AUC. Historical inputs are required."
+      }
+    },
+    {
+      "id": "m4-s4",
+      "rank": 10,
+      "tier": "Keep if space allows",
+      "milestone": 4,
+      "slide": 4,
+      "title": "The CLI connects a finding to inspectable source evidence",
+      "summary": "The h11 assessment links its zero-commit measurement to HTTPcore and Uvicorn dependency evidence.",
+      "explanation": "The two screenshots show the assessment and a pinned HTTPcore manifest page. The research moves from a chart into a tool a newcomer can inspect. The pinned dependency manifests supplied through the research note are listed in sources/source_register.json.",
+      "limitation": "Screenshots document an earlier local implementation and may differ from the current tabbed CLI. Dependency declarations establish use relationships, not deployment volume or a safety guarantee.",
+      "keep_reason": "Useful product proof, but overlaps the top-ranked research finding.",
+      "images": [
+        "assets/m4-s4-the-cli-connects-a-finding-to-inspectable-source-evidence-1.png",
+        "assets/m4-s4-the-cli-connects-a-finding-to-inspectable-source-evidence-2.png"
+      ],
+      "preferred_images": [
+        "assets/m4-s4-the-cli-connects-a-finding-to-inspectable-source-evidence-1.png",
+        "assets/m4-s4-the-cli-connects-a-finding-to-inspectable-source-evidence-2.png"
+      ],
+      "alt_text": "The CLI connects a finding to inspectable source evidence. The h11 assessment links its zero-commit measurement to HTTPcore and Uvicorn dependency evidence.",
+      "source_deck": "Milestone 4 Presentation (1).pptx",
+      "code_reference": {
+        "status": "direct_packaged_implementation",
+        "references": [
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Builds summary and selects downstream evidence",
+            "symbol": "_summarize",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/research.py",
+            "internal_line": 13,
+            "sha256": "60f2a81bf7b14544bcd137f9d393a9eb6aaa0ed8cc2d2899678b3434838e6417"
+          },
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Matches measurements by numeric GitHub identity",
+            "symbol": "lookup",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/research.py",
+            "internal_line": 34,
+            "sha256": "60f2a81bf7b14544bcd137f9d393a9eb6aaa0ed8cc2d2899678b3434838e6417"
+          },
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Prints source URLs and measurement coverage",
+            "symbol": "_print_research",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/cli.py",
+            "internal_line": 17,
+            "sha256": "cc7813227b5b8730791cf4eced4042a3f57cdbf6ee299d3e33d9fa1d57ec9a5b"
+          },
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Packaged reviewed dependency evidence",
+            "symbol": "adoption",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/research_data.json",
+            "internal_line": 1481,
+            "sha256": "8f8e778c6acc3e409afbdf1db480873601656a76eb6f8ffa9fd5c341b3ed2798"
+          },
+          {
+            "path": "demos/paged-cli/README.md",
+            "purpose": "Demo usage and installation boundaries",
+            "symbol": null,
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/README.md"
+          }
+        ],
+        "review_note": "The reviewed ZIP is the older paged CLI, not the latest tabbed local version. It combines live metadata with packaged historical research."
+      }
+    },
+    {
+      "id": "m4-s6",
+      "rank": 11,
+      "tier": "Appendix",
+      "milestone": 4,
+      "slide": 6,
+      "title": "The CLI presents a short finding and its limits together",
+      "summary": "The OpenClaw finding summarizes the eight-versus-four active-week comparison and states its coverage limits.",
+      "explanation": "This screenshot demonstrates turning temporal measurements into a concise explanation. A newcomer can read a finding, investigate its evidence and retain the same measurement context in the export.",
+      "limitation": "This is a screenshot of a saved tool output, not independent new research. Do not claim the historical statement is a live repository status.",
+      "keep_reason": "Completes the research-to-tool narrative; use with the demo.",
+      "images": [
+        "assets/m4-s6-the-cli-presents-a-short-finding-and-its-limits-together-1.png"
+      ],
+      "preferred_images": [
+        "assets/m4-s6-the-cli-presents-a-short-finding-and-its-limits-together-1.png"
+      ],
+      "alt_text": "The CLI presents a short finding and its limits together. The OpenClaw finding summarizes the eight-versus-four active-week comparison and states its coverage limits.",
+      "source_deck": "Milestone 4 Presentation (1).pptx",
+      "code_reference": {
+        "status": "direct_packaged_implementation",
+        "references": [
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "OpenClaw and DeepSeek finding and limit strings",
+            "symbol": "viral pilot finding",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/milestone_findings.json",
+            "internal_line": 10,
+            "sha256": "794f8fee667c8b3fc6f1b4cd1cb9d3113309aa80886e21d9af49ad9d9861f724"
+          },
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Selects repository-related saved findings",
+            "symbol": "lookup",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/research.py",
+            "internal_line": 34,
+            "sha256": "60f2a81bf7b14544bcd137f9d393a9eb6aaa0ed8cc2d2899678b3434838e6417"
+          },
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Prints each finding and its limit",
+            "symbol": "_print_research",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/cli.py",
+            "internal_line": 17,
+            "sha256": "cc7813227b5b8730791cf4eced4042a3f57cdbf6ee299d3e33d9fa1d57ec9a5b"
+          }
+        ],
+        "review_note": "These are authored saved findings surfaced by code; they are not dynamically inferred causal conclusions."
+      }
+    },
+    {
+      "id": "m1-s7",
+      "rank": 12,
+      "tier": "Appendix",
+      "milestone": 1,
+      "slide": 7,
+      "title": "Removing Microsoft repositories did not erase the observed separation",
+      "summary": "The original comparison retained strong signal separation after Microsoft-owned repositories were removed.",
+      "explanation": "The before/after bar chart checks whether the initial patterns were driven solely by Microsoft repositories. Several signals remained strong. This was a useful robustness check on one source of owner concentration.",
+      "limitation": "This does not remove all organization, ecosystem or dataset-selection bias. The supplied image is cropped at the bottom, so some labels/legend are unavailable. Preserve it as a historical exhibit or rebuild from source code before prominent publication.",
+      "keep_reason": "A useful check, but the counterexample test is more informative.",
+      "images": [
+        "assets/m1-s7-removing-microsoft-repositories-did-not-erase-the-observed-separation-1.png"
+      ],
+      "preferred_images": [
+        "assets/m1-s7-removing-microsoft-repositories-did-not-erase-the-observed-separation-1.png"
+      ],
+      "alt_text": "Removing Microsoft repositories did not erase the observed separation. The original comparison retained strong signal separation after Microsoft-owned repositories were removed.",
+      "source_deck": "Milestone 1 Presentation (2).pptx",
+      "code_reference": {
+        "status": "original_owner_context_found_removal_code_still_missing",
+        "references": [
+          {
+            "path": "references/milestone-1-original.ipynb",
+            "url": "references/milestone-1-original.ipynb",
+            "source_type": "uploaded_notebook",
+            "library_file_id": "libfile_b2486f7b12fc8191875c413498b67587",
+            "cell_position_1_based": 6,
+            "cell_id": "nL1F9rOGgaC5",
+            "purpose": "Original owner counts, including 23 Microsoft good repositories",
+            "github_location": null
+          },
+          {
+            "path": "references/milestone-1-original.ipynb",
+            "url": "references/milestone-1-original.ipynb",
+            "source_type": "uploaded_notebook",
+            "library_file_id": "libfile_b2486f7b12fc8191875c413498b67587",
+            "cell_position_1_based": 8,
+            "cell_id": "xjQLUc7HgaC7",
+            "purpose": "Original owner-composition interpretation",
+            "github_location": null
+          },
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "owners.ne(\"microsoft\") and before/after signal comparison",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "6. Are we measuring owner identity or counting popularity twice?",
+            "cell_id": "77560094",
+            "cell_position_1_based": 14
+          }
+        ],
+        "review_note": "The uploaded notebook preserves the owner concentration finding but does not contain a without-Microsoft evaluation or side-by-side bar-chart implementation. The later notebook remains the related code reference."
+      }
+    },
+    {
+      "id": "m1-s6",
+      "rank": 13,
+      "tier": "Appendix",
+      "milestone": 1,
+      "slide": 6,
+      "title": "Age stratification changed which signals looked useful",
+      "summary": "Push recency retained separation within age groups, but the strength depended on the group.",
+      "explanation": "This original-cohort heatmap uses direction-independent AUC. It displays push-recency separation around 0.68 for 2\u20135 years, 1.00 for 5\u201310 years and 0.74 for under 2 years. Breaking the sample into age groups reduces one obvious imbalance while exposing limited group sizes.",
+      "limitation": "The 5\u201310 year group had only one uncertain repository, making the 1.00 especially unstable. Stratification does not eliminate confounding. This is an earlier cohort than Milestone 2 slide 5.",
+      "keep_reason": "Historical support for the more complete age-analysis story.",
+      "images": [
+        "assets/m1-s6-age-stratification-changed-which-signals-looked-useful-1.png"
+      ],
+      "preferred_images": [
+        "assets/m1-s6-age-stratification-changed-which-signals-looked-useful-1.png"
+      ],
+      "alt_text": "Age stratification changed which signals looked useful. Push recency retained separation within age groups, but the strength depended on the group.",
+      "source_deck": "Milestone 1 Presentation (2).pptx",
+      "code_reference": {
+        "status": "original_metric_definition_found_stratified_code_still_missing",
+        "references": [
+          {
+            "path": "references/milestone-1-original.ipynb",
+            "url": "references/milestone-1-original.ipynb",
+            "source_type": "uploaded_notebook",
+            "library_file_id": "libfile_b2486f7b12fc8191875c413498b67587",
+            "cell_position_1_based": 38,
+            "cell_id": "693efa6f",
+            "purpose": "Original single-signal direction-independent AUC definition",
+            "github_location": null
+          },
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "Age grouping and within-group evaluation",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "5. Compare repositories of roughly similar ages",
+            "cell_id": "93c44422",
+            "cell_position_1_based": 12
+          },
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "Defines separation_auc = max(raw_auc, 1 - raw_auc)",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "3. Which individual clues separate our groups?",
+            "cell_id": "2381e57f",
+            "cell_position_1_based": 8
+          }
+        ],
+        "review_note": "Original notebook confirms max(AUC, 1-AUC) as the separation metric. It contains no within-age-group evaluation or stratified heatmap implementation; the later notebook is still the related method reference."
+      }
+    },
+    {
+      "id": "m1-s4",
+      "rank": 14,
+      "tier": "Appendix",
+      "milestone": 1,
+      "slide": 4,
+      "title": "The baseline ranked candidate repository signals",
+      "summary": "Age, issue counts, subscribers and push recency separated the original labeled groups more strongly than several other metadata signals.",
+      "explanation": "The original baseline is an exploratory single-signal, direction-independent AUC ranking. The dashed 0.5 line marks chance-level separation. Later age-stratified checks and counterexamples tested whether the ranking reflected sample construction.",
+      "limitation": "Exploratory separation is not held-out model accuracy, a calibrated probability of trust or causal evidence. Use alongside the later stress test rather than as the headline result.",
+      "keep_reason": "Background for readers interested in the research progression.",
+      "images": [
+        "assets/m1-s4-the-baseline-ranked-candidate-repository-signals-1.png"
+      ],
+      "preferred_images": [
+        "assets/m1-s4-the-baseline-ranked-candidate-repository-signals-1.png"
+      ],
+      "alt_text": "The baseline ranked candidate repository signals. Age, issue counts, subscribers and push recency separated the original labeled groups more strongly than several other metadata signals.",
+      "source_deck": "Milestone 1 Presentation (2).pptx",
+      "code_reference": {
+        "status": "original_numeric_analysis_found_chart_renderer_not_found",
+        "references": [
+          {
+            "path": "references/milestone-1-original.ipynb",
+            "url": "references/milestone-1-original.ipynb",
+            "source_type": "uploaded_notebook",
+            "library_file_id": "libfile_b2486f7b12fc8191875c413498b67587",
+            "cell_position_1_based": 38,
+            "cell_id": "693efa6f",
+            "purpose": "Original 106-repository per-signal AUC code and saved ranking",
+            "github_location": null
+          },
+          {
+            "path": "references/milestone-1-original.ipynb",
+            "url": "references/milestone-1-original.ipynb",
+            "source_type": "uploaded_notebook",
+            "library_file_id": "libfile_b2486f7b12fc8191875c413498b67587",
+            "cell_position_1_based": 33,
+            "cell_id": "YYCyAqLXnG1y",
+            "purpose": "Fractional-day age and push-recency definitions",
+            "github_location": null
+          },
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "evaluate_signals and single-signal bar plot",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "3. Which individual clues separate our groups?",
+            "cell_id": "2381e57f",
+            "cell_position_1_based": 8
+          },
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "Original cohort filter",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "4. Does old = good survive harder examples?",
+            "cell_id": "5f4051d8",
+            "cell_position_1_based": 10
+          }
+        ],
+        "review_note": "The uploaded original notebook includes the 106-repository AUC method and saved table, including age AUC 0.971545. It does not contain the exact slide bar-chart rendering. Saved push-recency AUC is 0.884146; do not silently equate every value with a later slide or snapshot."
+      }
+    },
+    {
+      "id": "m2-s7",
+      "rank": 15,
+      "tier": "Appendix",
+      "milestone": 2,
+      "slide": 7,
+      "title": "REA showed a simultaneous weekly attention and commit surge",
+      "summary": "The original slide reported 78,520 stars and 1,064 counted commits in one completed week.",
+      "explanation": "The historical weekly chart motivates looking at attention and development together. The final displayed week is a separate later interval and must not be assumed to be a complete follow-up window. The later standardized recount records 1,165 peak-week non-merge commits for REA.",
+      "limitation": "1,064 from this slide and 1,165 from the later recount belong to different measurement versions. Do not silently replace or combine them. The chart alone does not establish meaningful work, sustained follow-up development, trust, or whether attention preceded development.",
+      "keep_reason": "Interesting case study, but its historical method needs more explanation than the standardized comparison.",
+      "images": [
+        "assets/m2-s7-rea-showed-a-simultaneous-weekly-attention-and-commit-surge-1.png"
+      ],
+      "preferred_images": [
+        "assets/m2-s7-rea-showed-a-simultaneous-weekly-attention-and-commit-surge-1.png"
+      ],
+      "alt_text": "REA showed a simultaneous weekly attention and commit surge. The original slide reported 78,520 stars and 1,064 counted commits in one completed week.",
+      "source_deck": "Milestone 2 Presentation (2).pptx",
+      "code_reference": {
+        "status": "direct_historical_plot_method",
+        "references": [
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "Reads weekly commit API response",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "REA weekly activity collection",
+            "cell_id": "bChdyso0iOnt",
+            "cell_position_1_based": 26
+          },
+          {
+            "path": "notebooks/002_temporal_research.ipynb",
+            "purpose": "Plots completed and unfinished REA weeks",
+            "symbol": null,
+            "line": null,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/notebooks/002_temporal_research.ipynb",
+            "section": "REA weekly star and commit chart",
+            "cell_id": "IKM1C5n8iamZ",
+            "cell_position_1_based": 27
+          },
+          {
+            "path": "research_milestone1/standardize_pilots.py",
+            "purpose": "Later common-method recount with different historical interpretation",
+            "symbol": "main",
+            "line": 72,
+            "commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b/research_milestone1/standardize_pilots.py#L72"
+          }
+        ],
+        "review_note": "Notebook output is cleared and original REA inputs are absent. The earlier 1,064 and later 1,165 counts must remain versioned. Live collection cells were not run."
+      }
+    },
+    {
+      "id": "m3-s6",
+      "rank": 16,
+      "tier": "Appendix",
+      "milestone": 3,
+      "slide": 6,
+      "title": "The prototype organized evidence for newcomers",
+      "summary": "The proposed flow takes an unfamiliar repository through relationship context, supporting evidence and review needs.",
+      "explanation": "The diagram connects the research to a user task: identify relationships; show activity, documented use, sources and dates; distinguish verified facts, unverified claims and missing evidence. It is useful as product rationale.",
+      "limitation": "This slide describes a prototype goal, not a separately validated research finding or a guarantee that every feature is deployed.",
+      "keep_reason": "Keep for a methodology or product section rather than a findings grid.",
+      "images": [
+        "assets/m3-s6-the-prototype-organized-evidence-for-newcomers-1.png"
+      ],
+      "preferred_images": [
+        "assets/m3-s6-the-prototype-organized-evidence-for-newcomers-1.png"
+      ],
+      "alt_text": "The prototype organized evidence for newcomers. The proposed flow takes an unfamiliar repository through relationship context, supporting evidence and review needs.",
+      "source_deck": "Milestone 3 Presentation (2).pptx",
+      "code_reference": {
+        "status": "conceptual_flow_with_related_implementation",
+        "references": [
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Connects live metadata and packaged research",
+            "symbol": "_from_record",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/detect.py",
+            "internal_line": 94,
+            "sha256": "6a0d07f09875a1f00ce4e3963f48d5142f4e8a0d6f33149514d7351ea192d500"
+          },
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Assembles summary, measurements, provenance, sources and findings",
+            "symbol": "lookup",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/research.py",
+            "internal_line": 34,
+            "sha256": "60f2a81bf7b14544bcd137f9d393a9eb6aaa0ed8cc2d2899678b3434838e6417"
+          },
+          {
+            "path": "demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "purpose": "Renders activity, sources and findings sections",
+            "symbol": "_print_research",
+            "line": null,
+            "commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef",
+            "url": "https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/blob/1bc3287efcd8e9d92f44c1106fa8bb52210452ef/demos/paged-cli/original-repo-detector-python-demo-paged.zip",
+            "archive_member": "original_repo_detector-1.0.0-py3-none-any.whl!/original_repo_detector/cli.py",
+            "internal_line": 17,
+            "sha256": "cc7813227b5b8730791cf4eced4042a3f57cdbf6ee299d3e33d9fa1d57ec9a5b"
+          }
+        ],
+        "review_note": "The slide is a product flow, not a chart generated by one function. These files implement related behavior; no deployed website connection was verified."
+      }
+    }
+  ],
+  "schema_note": "Asset and local-reference paths are relative to this folder root, not the data directory. Remote code URLs are pinned to inspected commits."
+}

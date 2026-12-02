@@ -10,7 +10,15 @@ dependencies = [
     "pydantic>=2.13",
 ]
 
+[project.scripts]
+repocheck = "gh_signals.cli:main"
+original-repo-detector = "gh_signals.cli:main"
+repocheck-web = "gh_signals.web:main"
+
 [dependency-groups]
+build = [
+    "pyinstaller>=6.22",
+]
 dev = [
     "ipykernel>=7.3",
     "jupyterlab>=4.6",
