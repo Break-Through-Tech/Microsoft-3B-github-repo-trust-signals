@@ -1,0 +1,220 @@
+[
+  {
+    "milestone": 1,
+    "slide": 4,
+    "deck": "Milestone 1 Presentation (2).pptx",
+    "text": [
+      "Baseline Good vs Uncertain"
+    ],
+    "notes": "",
+    "images": [
+      "assets/m1-s4-the-baseline-ranked-candidate-repository-signals-1.png"
+    ]
+  },
+  {
+    "milestone": 1,
+    "slide": 5,
+    "deck": "Milestone 1 Presentation (2).pptx",
+    "text": [
+      "Age as a possible confounder"
+    ],
+    "notes": "",
+    "images": [
+      "assets/m1-s5-the-original-labels-were-strongly-imbalanced-by-age-1.png"
+    ]
+  },
+  {
+    "milestone": 1,
+    "slide": 6,
+    "deck": "Milestone 1 Presentation (2).pptx",
+    "text": [
+      "Prospects after partial removal of age"
+    ],
+    "notes": "",
+    "images": [
+      "assets/m1-s6-age-stratification-changed-which-signals-looked-useful-1.png"
+    ]
+  },
+  {
+    "milestone": 1,
+    "slide": 7,
+    "deck": "Milestone 1 Presentation (2).pptx",
+    "text": [
+      "Proof the Microsoft repos are not the only good repos"
+    ],
+    "notes": "",
+    "images": [
+      "assets/m1-s7-removing-microsoft-repositories-did-not-erase-the-observed-separation-1.png"
+    ]
+  },
+  {
+    "milestone": 1,
+    "slide": 8,
+    "deck": "Milestone 1 Presentation (2).pptx",
+    "text": [
+      "Some features are redundant"
+    ],
+    "notes": "",
+    "images": [
+      "assets/m1-s8-several-popularity-metrics-repeat-the-same-information-1.png"
+    ]
+  },
+  {
+    "milestone": 2,
+    "slide": 3,
+    "deck": "Milestone 2 Presentation (2).pptx",
+    "text": [
+      "Viral Repo Analysis",
+      "01"
+    ],
+    "notes": "",
+    "images": [
+      "assets/m2-s3-section-divider.png"
+    ]
+  },
+  {
+    "milestone": 2,
+    "slide": 4,
+    "deck": "Milestone 2 Presentation (2).pptx",
+    "text": [
+      "Does Recent Activity Still Matter?",
+      "Among older projects, known-good repos were updated more recently, while uncertain repos often went quiet. While stars and forks were useful clues, recent repo pushes separated the groups more clearly among repos aged 2–5 years. It is the strongest signal for if a repo is being maintained."
+    ],
+    "notes": "",
+    "images": [
+      "assets/m2-s4-counterexamples-exposed-the-limits-of-repository-age-1.png"
+    ]
+  },
+  {
+    "milestone": 2,
+    "slide": 5,
+    "deck": "Milestone 2 Presentation (2).pptx",
+    "text": [
+      "Recent Updates vs. Popularity",
+      "When we compare repos of roughly the same age, do stars, forks, recent updates, and other signals still distinguish known-good from uncertain repos?\n\nPopularity signals separated our groups more clearly among older repos; for repos aged 2–5 years, recent updates and open issue counts stood out more.\n\nWhile age may not predict trustworthiness, it may point to the stage of life a repo is in."
+    ],
+    "notes": "",
+    "images": [
+      "assets/m2-s5-signals-behaved-differently-across-repository-age-groups-1.png"
+    ]
+  },
+  {
+    "milestone": 2,
+    "slide": 6,
+    "deck": "Milestone 2 Presentation (2).pptx",
+    "text": [
+      "Does Development Continue After Virality? ",
+      "Both repos experienced viral growth, but OpenClaw had a larger observed star surge and commits in all eight follow-up weeks, compared with four for DeepSeek."
+    ],
+    "notes": "",
+    "images": [
+      "assets/m2-s6-development-after-viral-attention-varied-by-project-1.png",
+      "assets/m2-s6-development-after-viral-attention-varied-by-project-2.png"
+    ]
+  },
+  {
+    "milestone": 2,
+    "slide": 7,
+    "deck": "Milestone 2 Presentation (2).pptx",
+    "text": [
+      "REA: Attention and Development Surged Together ",
+      "REA gained 78,520 stars alongside 1,064 commits in one completed week.\n\nViral growth backed by meaningful, sustained development may support trustworthiness.  "
+    ],
+    "notes": "",
+    "images": [
+      "assets/m2-s7-rea-showed-a-simultaneous-weekly-attention-and-commit-surge-1.png"
+    ]
+  },
+  {
+    "milestone": 3,
+    "slide": 4,
+    "deck": "Milestone 3 Presentation (2).pptx",
+    "text": [
+      "Quiet Software v.s. Neglected Software ",
+      "We screened six repositories for five or fewer non-merge commits in a saved 90-day window. Rich and h11 both have documented use by other projects while having zero development. Our tool should investigate what quietness means before treating it as a warning."
+    ],
+    "notes": "",
+    "images": [
+      "assets/m3-s4-quiet-repositories-can-still-have-documented-downstream-use-1.png"
+    ]
+  },
+  {
+    "milestone": 3,
+    "slide": 5,
+    "deck": "Milestone 3 Presentation (2).pptx",
+    "text": [
+      "How Timezone Assumptions Affect Daily Counts (REA) ",
+      "Distinguish attention from development: Did a project gain attention after development, or did development respond to a surge in attention? Tracking which comes first helps us distinguish those patterns instead of treating every popularity spike the same. "
+    ],
+    "notes": "",
+    "images": [
+      "assets/m3-s5-daily-timing-conclusions-depend-on-day-boundaries-1.png"
+    ]
+  },
+  {
+    "milestone": 3,
+    "slide": 6,
+    "deck": "Milestone 3 Presentation (2).pptx",
+    "text": [
+      "Prototype to Help Newcomers Understand Unfamiliar Repos",
+      "Goal: Help someone unfamiliar with an ecosystem understand a repository’s relationships and review supporting evidence. It would distinguish verified facts from unverified claims and missing information, helping the user decide what deserves closer investigation. "
+    ],
+    "notes": "",
+    "images": [
+      "assets/m3-s6-the-prototype-organized-evidence-for-newcomers-1.png"
+    ]
+  },
+  {
+    "milestone": 3,
+    "slide": 7,
+    "deck": "Milestone 3 Presentation (2).pptx",
+    "text": [
+      "Repo Alternatives + Github Fork",
+      "How are projects related to one another? Dotted lines = project relations described in project documentation. This consists of inspired repos or alternatives to the original. These alone do not inherently establish trustworthiness or code quality. Solid = Github forks."
+    ],
+    "notes": "",
+    "images": [
+      "assets/m3-s7-documented-alternatives-and-recorded-forks-are-different-relationships-1.png"
+    ]
+  },
+  {
+    "milestone": 4,
+    "slide": 4,
+    "deck": "Milestone 4 Presentation (1).pptx",
+    "text": [
+      "Low Commit Activity Can Coexist with Downstream Use ",
+      "h11 had zero non-merge commits in the measured 90-day window. HTTPcore and Uvicorn both declared h11 as a dependency, and the CLI links directly to that evidence."
+    ],
+    "notes": ".\\.venv\\Scripts\\original-repo-detector.exe repo",
+    "images": [
+      "assets/m4-s4-the-cli-connects-a-finding-to-inspectable-source-evidence-1.png",
+      "assets/m4-s4-the-cli-connects-a-finding-to-inspectable-source-evidence-2.png"
+    ]
+  },
+  {
+    "milestone": 4,
+    "slide": 5,
+    "deck": "Milestone 4 Presentation (1).pptx",
+    "text": [
+      "JSON Export Preserves Measurement Uncertainty ",
+      "For Ripgrep, the CLI records 24 as the observed lower bound and null as the exact count. The export also preserves the coverage status and observation cutoff so a model pipeline can distinguish an unknown count from a measured zero. "
+    ],
+    "notes": "",
+    "images": [
+      "assets/m4-s5-the-export-preserves-unknown-counts-as-unknown-1.png"
+    ]
+  },
+  {
+    "milestone": 4,
+    "slide": 6,
+    "deck": "Milestone 4 Presentation (1).pptx",
+    "text": [
+      "Openclaw’s “finding”:",
+      "The tool gives a newcomer a short assessment, lets them trace it back to the source, and exports the same measurements with what the data actually captured for model evaluation."
+    ],
+    "notes": "",
+    "images": [
+      "assets/m4-s6-the-cli-presents-a-short-finding-and-its-limits-together-1.png"
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "primary": "Uploaded Ethan_Team_Findings.zip and exact selected ranges of four uploaded presentations.",
+  "selected_ranges": {
+    "1": "4–8",
+    "2": "3–7",
+    "3": "4–7",
+    "4": "4–6"
+  },
+  "supporting_documents": [
+    {
+      "name": "LOW_ACTIVITY_FINDINGS.md",
+      "library_file_id": "libfile_fbe3f1676ff481919974a02d3a2a28e5",
+      "used_for": "Exact UTC window, pinned dependency URLs, lower-bound methodology."
+    },
+    {
+      "name": "Microsoft_3B_Milestone_2_Research_Cleaned.ipynb - Colab.pdf",
+      "library_file_id": "libfile_b8db22fe1cfc81918a4573ede86abb6d",
+      "pages": "1, 6–7",
+      "used_for": "166-repository composition and overlapping-cohort interpretation."
+    },
+    {
+      "name": "Copy of Microsoft_3B_Milestone_1_Task_1_CLEANED(1).ipynb",
+      "library_file_id": "libfile_b2486f7b12fc8191875c413498b67587",
+      "packaged_path": "references/milestone-1-original.ipynb",
+      "used_for": "Original baseline and correlation code, owner context, and author notes on adviser guidance."
+    }
+  ],
+  "pinned_dependency_sources": [
+    {
+      "relationship": "HTTPcore declares h11",
+      "url": "https://github.com/encode/httpcore/blob/d1e17c53993fb5f3bfafedcd5aaca52a7264f0ed/pyproject.toml"
+    },
+    {
+      "relationship": "Uvicorn declares h11",
+      "url": "https://github.com/Kludex/uvicorn/blob/a382dad7c569484cb5e59ba423edf38c8b0b39aa/pyproject.toml"
+    },
+    {
+      "relationship": "Typer declares Rich",
+      "url": "https://github.com/fastapi/typer/blob/2e9bf9e49401e58c59947a28f062566343f94c8f/pyproject.toml"
+    }
+  ],
+  "conversation_review": "Prior chat retrieval supplied context on research progression but did not retrieve attributable presentation comments by Ethan or verbatim David feedback for these slide ranges. No quotes or endorsements have been invented. Selected slide notes contain no substantive presentation commentary. The additional original notebook contains author notes summarizing David’s guidance in cell 45; these are not treated as verbatim remarks.",
+  "evidence_boundary": "The source ZIP does not include all raw API responses, pinned provenance README versions, frozen Git logs or a full runnable demo. Original source_artifact paths in the CSV refer to upstream artifacts and are not all present here. Website captions describe saved observations, not live repository state.",
+  "code_mapping": "Read-only inspection of git objects and extracted ZIP/wheel members. No investigated repository, collector, notebook or CLI code was executed. Links are pinned to reviewed commits.",
+  "reviewed_branches": [
+    {
+      "branch": "ethan/temporal-research-handoff",
+      "reviewed_commit": "d6ecf8b22a80d705f322e9044dcc3fd620e6ce0b"
+    },
+    {
+      "branch": "ethan/paged-cli-demo",
+      "reviewed_commit": "1bc3287efcd8e9d92f44c1106fa8bb52210452ef"
+    }
+  ],
+  "packaging_note": "GitHub-ready layout. Local asset/reference paths are rooted at the package folder. Duplicate guides and copied CLI implementation files were removed."
+}

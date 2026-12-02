@@ -1,0 +1,140 @@
+[
+  {
+    "path": "assets/m3-s4-quiet-repositories-can-still-have-documented-downstream-use-1.png",
+    "original_path": "slide_images/m3_s04_image01.png",
+    "sha256": "72040976df8b250148a3a1f2cf0973509b94c590be2b272c768897897915e587",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m2-s4-counterexamples-exposed-the-limits-of-repository-age-1.png",
+    "original_path": "slide_images/m2_s04_image01.png",
+    "sha256": "37dafe44e8a835e96b1b8178c56b03368f011752057c3e5db52653953c9e1ba1",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m2-s6-development-after-viral-attention-varied-by-project-1.png",
+    "original_path": "slide_images/m2_s06_image01.png",
+    "sha256": "90f1c6999670c3f0ad36aae5c391a9878e47d3bb1acec330d56f2a872618eb42",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m2-s6-development-after-viral-attention-varied-by-project-2.png",
+    "original_path": "slide_images/m2_s06_image02.png",
+    "sha256": "4aa510e10ad977683bda3867f3d5ff326eb15c63813cf0160b2a8c30744461a8",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m4-s5-the-export-preserves-unknown-counts-as-unknown-1.png",
+    "original_path": "slide_images/m4_s05_image01.png",
+    "sha256": "274870dc836476fa54170b493262261e0a5cf6715d02264b432f47517e3bb8cb",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m3-s7-documented-alternatives-and-recorded-forks-are-different-relationships-1.png",
+    "original_path": "slide_images/m3_s07_image01.png",
+    "sha256": "641bc084ba8de7aeca6f237983ec159d9a9a25e43d6955b4973533d9d8cf4d3c",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m3-s5-daily-timing-conclusions-depend-on-day-boundaries-1.png",
+    "original_path": "slide_images/m3_s05_image01.png",
+    "sha256": "c6c74270d1e6a4df6ba5d71395f1563a87777a0edf97860dd97242cced96977b",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m1-s8-several-popularity-metrics-repeat-the-same-information-1.png",
+    "original_path": "slide_images/m1_s08_image01.png",
+    "sha256": "d5b9bc9934a79428e7cdd4611dd6bb0069f5118a75c58e3fc6e4f505ae0b5996",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m1-s5-the-original-labels-were-strongly-imbalanced-by-age-1.png",
+    "original_path": "slide_images/m1_s05_image01.png",
+    "sha256": "7950033447f471f276c638bb211a1b74ccade6d8919978c9ad4d81284b049ba9",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m2-s5-signals-behaved-differently-across-repository-age-groups-1.png",
+    "original_path": "slide_images/m2_s05_image01.png",
+    "sha256": "593c201fc6bc5378c05166caaf76454ecb2f49b42a77ec3b587e7cb5cdcd3c3e",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m4-s4-the-cli-connects-a-finding-to-inspectable-source-evidence-1.png",
+    "original_path": "slide_images/m4_s04_image01.png",
+    "sha256": "769f603a39785542303da0055df7eeff8557a22a0b1c14992c10c1d0e9753a7c",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m4-s4-the-cli-connects-a-finding-to-inspectable-source-evidence-2.png",
+    "original_path": "slide_images/m4_s04_image02.png",
+    "sha256": "81258772662a06f80ed9607636aa9bd93439e656767c9e56a4bb299cb4a9b2ea",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m4-s6-the-cli-presents-a-short-finding-and-its-limits-together-1.png",
+    "original_path": "slide_images/m4_s06_image01.png",
+    "sha256": "c45f51cebfcffeaa1e9fde405588c8c7cd49659af9f1eeac80f92ca2f621c33b",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m1-s7-removing-microsoft-repositories-did-not-erase-the-observed-separation-1.png",
+    "original_path": "slide_images/m1_s07_image01.png",
+    "sha256": "d22f1c490aece8b0a679db1299043155f4d2ab323c4f93991bf24a8e84d07807",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m1-s6-age-stratification-changed-which-signals-looked-useful-1.png",
+    "original_path": "slide_images/m1_s06_image01.png",
+    "sha256": "0d54149755d6baf22d41daeb20a1de6cb43a9644c63d8d79cddfe2599bac177f",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m1-s4-the-baseline-ranked-candidate-repository-signals-1.png",
+    "original_path": "slide_images/m1_s04_image01.png",
+    "sha256": "9fd6d6a90a980e0028dd320561c114a36abeb0b1f4c6f923c6f00ae66ae1ffcb",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m2-s7-rea-showed-a-simultaneous-weekly-attention-and-commit-surge-1.png",
+    "original_path": "slide_images/m2_s07_image01.png",
+    "sha256": "ea2a92c831c107a6a8ba8f00b9e8eb81eaf4220245d88fe623dff773899e65cb",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m3-s6-the-prototype-organized-evidence-for-newcomers-1.png",
+    "original_path": "slide_images/m3_s06_image01.png",
+    "sha256": "17b450536f68e04dafa27e3c299807dd3b7aa6bd4c8680ae3c719e0df455af3f",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/downstream-use.png",
+    "original_path": "figures/downstream_use.png",
+    "sha256": "60790b4eff7a0a7df5241b4535b8c8a009c7523a965a0d07085ad237eda2ac84",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/standardized-pilot-comparison.png",
+    "original_path": "figures/standardized_pilot_comparison.png",
+    "sha256": "062bdb9266683ddaea09ef69eb583a55fde8c9031c077855539e5ebd17a4f058",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/provenance-map.png",
+    "original_path": "figures/provenance_map.png",
+    "sha256": "ab68b6e2ea0dd99f10903f67d8201324d30347c76773af8eb1ca50d4eeb5e274",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/activity-screen.png",
+    "original_path": "figures/activity_screen.png",
+    "sha256": "043dbe3f99c64df820afbd8c865038ada79c9e26c365d2c24c44e2ca55f986a9",
+    "role": "source visual"
+  },
+  {
+    "path": "assets/m2-s3-section-divider.png",
+    "original_path": "slide_images/m2_s03_image01.png",
+    "sha256": "59985525aef8697192061deb8acb53c7d82066e0e4a4ec043d238a46b35ac31f",
+    "role": "decorative; omit from findings"
+  }
+]

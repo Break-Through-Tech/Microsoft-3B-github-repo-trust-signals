@@ -1,0 +1,13 @@
+{
+  "asset_matches": {
+    "downstream_use.png": true,
+    "standardized_pilot_comparison.png": true,
+    "provenance_map.png": true,
+    "activity_screen.png": true,
+    "temporal_features_long.csv": false
+  },
+  "findings_mapped": 16,
+  "method": "Static inspection; no runtime or end-to-end reproduction claimed.",
+  "temporal_csv_parsed_rows_equal": true,
+  "temporal_csv_note": "Both files contain the same 93 parsed records; byte difference is line endings."
+}

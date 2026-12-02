@@ -1,0 +1,673 @@
+{
+  "model_version": "zara-label-agreement-v1",
+  "target": "Agreement with saved good versus uncertain team labels",
+  "feature_names": [
+    "days_since_last_commit",
+    "release_count",
+    "days_since_last_release",
+    "contributor_count",
+    "stars_to_forks",
+    "forks_checked",
+    "active_fork_ratio",
+    "merged_pr_count",
+    "archived",
+    "has_license",
+    "repo_age_days"
+  ],
+  "imputation_medians": [
+    3.0,
+    49.0,
+    20.0,
+    277.5,
+    6.6,
+    100.0,
+    0.0,
+    1069.0,
+    0.0,
+    1.0,
+    3247.0
+  ],
+  "scaler_mean": [
+    448.4427083333333,
+    318.6041666666667,
+    336.6770833333333,
+    229.390625,
+    27.370781250000004,
+    85.65104166666667,
+    0.035520833333333314,
+    9089.671875,
+    0.171875,
+    0.9479166666666666,
+    2995.6614583333335
+  ],
+  "scaler_scale": [
+    994.4337463523314,
+    1674.4792223950215,
+    848.6142256986739,
+    179.97950842742083,
+    120.90068222044417,
+    30.46442766706116,
+    0.06157430794824708,
+    18833.181085344444,
+    0.37727176461405115,
+    0.22219509383022384,
+    1866.1968414437258
+  ],
+  "coefficients": [
+    -2.1910234534040707,
+    0.3520602001351041,
+    -0.49232942563842025,
+    0.9575846669298795,
+    -0.3591437297231535,
+    0.9287801244767667,
+    -0.09348378376413799,
+    0.5038859109733858,
+    -1.7330842727521902,
+    0.2381902354648977,
+    1.5130625102338946
+  ],
+  "intercept": 0.056477106299380166,
+  "decision_threshold": 0.5,
+  "metrics": {
+    "roc_auc": 0.9767857142857144,
+    "accuracy": 0.9583333333333334,
+    "balanced_accuracy": 0.9642857142857143,
+    "f1_good_label": 0.9629629629629629,
+    "confusion_matrix_uncertain_good": [
+      [
+        20,
+        0
+      ],
+      [
+        2,
+        26
+      ]
+    ],
+    "training_cv_auc": [
+      0.9918478260869565,
+      0.9918478260869565,
+      0.9623188405797102,
+      0.9942028985507246,
+      0.9971590909090909
+    ]
+  },
+  "source_sha256": {
+    "repo_featuresFINAL.csv": "57ff4354cc053e9bae0206871d0285bc3ee36d084dcfa8119811883a7d24d2c8",
+    "repo_labels_final.csv": "fcb810b100197f5df9e8075c9f666d076974ffc37ca652e85b8e7df4fef798ff"
+  },
+  "sklearn_version": "1.9.1",
+  "seed": 42,
+  "train_repositories": [
+    "zed-industries/zed",
+    "vllm-project/vllm",
+    "microsoft/kiota",
+    "multiwiii/baseflight",
+    "itsfatduck/optimizerduck",
+    "cloudflare/computer",
+    "react/react",
+    "rails/rails",
+    "duckdb/duckdb",
+    "tenstorrent/tensix-isa-simulator",
+    "dotnet/runtime",
+    "inavflights/inav",
+    "microsoft/ai-for-beginners",
+    "semmle/securityqueries",
+    "microsoft/web-dev-for-beginners",
+    "zhulinsen/daily_stock_analysis",
+    "nexu-io/html-anything",
+    "charmbracelet/bubbletea",
+    "taisly/agent",
+    "dotnet/sdk",
+    "666ghj/bettafish",
+    "apache/airflow",
+    "xj-it/three20",
+    "conventional-changelog-archived-repos/conventional-recommended-bump",
+    "laravel/framework",
+    "typescript-eslint/typescript-eslint",
+    "linkedin/rest.li",
+    "xojs/tslint-xo",
+    "date-fns/date-fns",
+    "astrid-runtime/book",
+    "cli/cli",
+    "pydantic/pydantic",
+    "numpy/numpy",
+    "siliconlabs/mltk",
+    "azure/azure-sdk-for-js",
+    "minio/operator",
+    "seniorjoinu/ic-stable-memory",
+    "microsoft/ml-for-beginners",
+    "rpm-software-management/yum",
+    "fmtlib/fmt",
+    "quipnetwork/hashsigs-rs",
+    "scikit-learn/scikit-learn",
+    "jqlang/jq",
+    "astral-sh/uv",
+    "sveltejs/svelte",
+    "unicity-sphere/sphere-sdk-connect-example",
+    "home-assistant/core",
+    "mdx-tom/gpt-5.6-instruct",
+    "numman-ali/openskills",
+    "semmle/securityexploits",
+    "gathin23/cleanyourtv",
+    "aleab/toastify",
+    "microsoft/powertoys",
+    "ansible/ansible",
+    "palantir/tslint",
+    "saishackclub/projects-archive",
+    "droninflight/dronin",
+    "microsoft/typescript-tslint-plugin",
+    "seriouscache/uabe",
+    "huggingface/transformers",
+    "microsoft/promptflow",
+    "faker-js/faker",
+    "minio/minio",
+    "postgres/postgres",
+    "opensearch-project/opensearch",
+    "foolcode/foolslide",
+    "ipfs/go-ipfs-posinfo",
+    "microsoft/bitnet",
+    "dotnet/maui",
+    "pytorch/pytorch",
+    "nandhakishorm/laya",
+    "microsoft/agent-framework",
+    "tensorflow/tensorflow",
+    "scipy/scipy",
+    "freecodecamp/freecodecamp",
+    "ohmyzsh/ohmyzsh",
+    "minio/kes",
+    "quipnetwork/hashsigs-ts",
+    "freestylefly/awesome-gpt-image-2",
+    "kubernetes/kubernetes",
+    "recommenders-team/recommenders",
+    "textualize/rich",
+    "psf/requests",
+    "junchao-cs/solarwm",
+    "openai/symphony",
+    "kubernetes-retired/kube-batch",
+    "cloudflare/moltworker",
+    "quipnetwork/hashsigs-solidity",
+    "junegunn/fzf",
+    "azure/azure-functions-host",
+    "hyperledger-archives/fabric",
+    "dbt-labs/dbt-core",
+    "lolner95/use-kimi-on-cursor",
+    "denoland/deno",
+    "clickhouse/clickhouse",
+    "k1low/serverless-s3-sync",
+    "grpc/grpc",
+    "microsoftgraph/msgraph-sdk-python",
+    "conventional-changelog-archived-repos/conventional-changelog-angular",
+    "elastic/elasticsearch",
+    "microsoft/terminal",
+    "spinner-cash/launchtrail",
+    "shardeum/shardeum",
+    "python/cpython",
+    "modelcontextprotocol/modelcontextprotocol",
+    "serde-rs/serde",
+    "hismax/redink",
+    "evilhero/mylar",
+    "coco-research/coco",
+    "microsoftgraph/msgraph-sdk-dotnet",
+    "anoma/anoma",
+    "conventional-changelog-archived-repos/validate-commit-msg",
+    "usepa/teva-spot-gui",
+    "azure/bicep",
+    "zmustafa/azuresupportagent",
+    "yuwen-cool/yuwen-publish-precheck",
+    "python-attrs/attrs",
+    "mozilla-b2g/b2g",
+    "zulip/zulip",
+    "shopify/dashing",
+    "pallets/jinja",
+    "quipnetwork/hashsigs-py",
+    "rust-lang/rust",
+    "dotnet/aspnetcore",
+    "microsoft/monaco-editor",
+    "bower/bower",
+    "localstack/localstack",
+    "pydantic/pydantic-ai",
+    "ajoberstar/gradle-git",
+    "microsoft/fluentui",
+    "joeseesun/opencli-skill",
+    "request/request",
+    "rustls/rustls",
+    "curl/curl",
+    "sqlfluff/sqlfluff",
+    "pre-commit/pre-commit",
+    "llvm/llvm-project",
+    "spring-projects/spring-boot",
+    "ggml-org/llama.cpp",
+    "microsoft/graphrag",
+    "modelcontextprotocol/servers-archived",
+    "neovim/neovim",
+    "hvdwolf/jexiftoolgui",
+    "osidemedia/higgsfield-ai-prompt-skill",
+    "burntsushi/ripgrep",
+    "azure/azure-cli",
+    "encode/httpx",
+    "protocolbuffers/protobuf",
+    "python-poetry/poetry",
+    "microsoft/markitdown",
+    "sqlalchemy/sqlalchemy",
+    "pallets/flask",
+    "axios/axios",
+    "microsoft/vscode",
+    "pytest-dev/pytest",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "microsoft/playwright",
+    "openai/whisper",
+    "pola-rs/polars",
+    "astrid-runtime/sdk-js",
+    "microsoft/semantic-kernel",
+    "rust-lang/regex",
+    "grafana/grafana",
+    "envoyproxy/envoy",
+    "tokio-rs/tokio",
+    "pandas-dev/pandas",
+    "boykopovar/anyps5",
+    "lightgbm-org/lightgbm",
+    "raga-ai-hub/ragaai-catalyst",
+    "django/django",
+    "mozilla-b2g/moztt",
+    "caddyserver/caddy",
+    "liamgvchi/gc-minimal-zine-poster",
+    "dotnet/efcore",
+    "narkoz/hacker-scripts",
+    "fastify/fastify",
+    "deepspeedai/deepspeed",
+    "tailwindlabs/tailwindcss",
+    "python-hyper/h11",
+    "pallets/click",
+    "astrid-runtime/handbook",
+    "astral-sh/ruff",
+    "redis/redis",
+    "prometheus/prometheus",
+    "hyperledger-archives/sawtooth-core",
+    "thealgorithms/python",
+    "git/git",
+    "microsoft/autogen",
+    "conventional-changelog-archived-repos/conventional-changelog-cli",
+    "fastapi/fastapi",
+    "microsoft/onnxruntime",
+    "tanstack/query"
+  ],
+  "holdout_repositories": [
+    "filecoin-project/go-shared-types",
+    "ebony-vinyl/dsh-our-free-model",
+    "unionlabs/union",
+    "codebuffai/freebuff",
+    "mozilla-b2g/gaia",
+    "getsentry/sentry",
+    "sharkdp/fd",
+    "vuejs/core",
+    "riaevangelist/node-ipc",
+    "xbuilderlab/cheat-on-content",
+    "syncthing/syncthing",
+    "azure/azure-sdk-for-python",
+    "mozilla-b2g/b2g-manifest",
+    "the-virtual-brain/tvb-data",
+    "torvalds/linux",
+    "ailyproject/aily-blockly",
+    "gohugoio/hugo",
+    "microsoft/phicookbook",
+    "wg/wrk",
+    "explosion/spacy",
+    "microsoft/typescript",
+    "unicity-aos/aos-ce",
+    "anthropics/skills",
+    "powershell/powershell",
+    "pytest-dev/pytest-incremental",
+    "hyperledger-archives/composer",
+    "erddevcode/elrondjs",
+    "vitest-dev/vitest",
+    "psf/black",
+    "nodejs/node",
+    "flutter/flutter",
+    "dotnet/roslyn",
+    "apache/spark",
+    "microsoft/azure-pipelines-agent",
+    "openjdk/jdk",
+    "microsoft/winget-cli",
+    "microsoft/generative-ai-for-beginners",
+    "spinabot/brigade",
+    "encode/django-rest-framework",
+    "traefik/traefik",
+    "golang/go",
+    "op7418/guizang-ppt-skill",
+    "prettier/prettier",
+    "sansan0/trendradar",
+    "jwplayer/jwplayer",
+    "encode/starlette",
+    "angular/angular",
+    "666ghj/mirofish"
+  ],
+  "label_counts": {
+    "uncertain": 98,
+    "good": 142
+  },
+  "missing_counts_by_label": {
+    "good": {
+      "days_since_last_commit": 0,
+      "release_count": 0,
+      "days_since_last_release": 18,
+      "contributor_count": 1,
+      "stars_to_forks": 0,
+      "forks_checked": 0,
+      "active_fork_ratio": 0,
+      "merged_pr_count": 2,
+      "archived": 0,
+      "has_license": 0,
+      "repo_age_days": 0
+    },
+    "uncertain": {
+      "days_since_last_commit": 0,
+      "release_count": 0,
+      "days_since_last_release": 43,
+      "contributor_count": 0,
+      "stars_to_forks": 7,
+      "forks_checked": 0,
+      "active_fork_ratio": 6,
+      "merged_pr_count": 3,
+      "archived": 0,
+      "has_license": 0,
+      "repo_age_days": 0
+    }
+  },
+  "limitations": [
+    "Scores measure agreement with the supplied team labels.",
+    "A random repository split can retain selection and related-project effects.",
+    "The dataset does not provide per-feature collection timestamps or complete coverage provenance.",
+    "Inputs are saved CSV measurements matched by normalized repository name.",
+    "Temporal pilot evidence is displayed separately from these 11 model inputs."
+  ],
+  "holdout_predictions": [
+    {
+      "repo": "filecoin-project/go-shared-types",
+      "label": "uncertain",
+      "probability_good_label": 4.285693840406634e-06,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "label": "uncertain",
+      "probability_good_label": 0.23297958926773144,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "unionlabs/union",
+      "label": "uncertain",
+      "probability_good_label": 0.39136959358796214,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "CodebuffAI/freebuff",
+      "label": "uncertain",
+      "probability_good_label": 0.38728181889568114,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "Mozilla-B2G/gaia",
+      "label": "uncertain",
+      "probability_good_label": 0.000479185535967962,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "getsentry/sentry",
+      "label": "good",
+      "probability_good_label": 0.9996595153008503,
+      "prediction": "good"
+    },
+    {
+      "repo": "sharkdp/fd",
+      "label": "good",
+      "probability_good_label": 0.9306890598964407,
+      "prediction": "good"
+    },
+    {
+      "repo": "vuejs/core",
+      "label": "good",
+      "probability_good_label": 0.9744988588080159,
+      "prediction": "good"
+    },
+    {
+      "repo": "RIAEvangelist/node-ipc",
+      "label": "uncertain",
+      "probability_good_label": 0.04741122117897361,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "XBuilderLAB/cheat-on-content",
+      "label": "uncertain",
+      "probability_good_label": 0.24609144277186185,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "syncthing/syncthing",
+      "label": "good",
+      "probability_good_label": 0.9892537060115593,
+      "prediction": "good"
+    },
+    {
+      "repo": "Azure/azure-sdk-for-python",
+      "label": "good",
+      "probability_good_label": 0.9988396648442536,
+      "prediction": "good"
+    },
+    {
+      "repo": "Mozilla-B2G/b2g-manifest",
+      "label": "uncertain",
+      "probability_good_label": 2.2118008083132454e-05,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "the-virtual-brain/tvb-data",
+      "label": "uncertain",
+      "probability_good_label": 0.00021034016771461007,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "torvalds/linux",
+      "label": "good",
+      "probability_good_label": 0.9905073264441516,
+      "prediction": "good"
+    },
+    {
+      "repo": "ailyProject/aily-blockly",
+      "label": "uncertain",
+      "probability_good_label": 0.31548483166092667,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "gohugoio/hugo",
+      "label": "good",
+      "probability_good_label": 0.9932976113560423,
+      "prediction": "good"
+    },
+    {
+      "repo": "microsoft/PhiCookBook",
+      "label": "good",
+      "probability_good_label": 0.3786479753902964,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "wg/wrk",
+      "label": "uncertain",
+      "probability_good_label": 0.1579989191057815,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "explosion/spaCy",
+      "label": "good",
+      "probability_good_label": 0.9883627382366981,
+      "prediction": "good"
+    },
+    {
+      "repo": "microsoft/TypeScript",
+      "label": "good",
+      "probability_good_label": 0.9899232982133942,
+      "prediction": "good"
+    },
+    {
+      "repo": "unicity-aos/aos-ce",
+      "label": "uncertain",
+      "probability_good_label": 0.011470219365654401,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "anthropics/skills",
+      "label": "good",
+      "probability_good_label": 0.11977800672087094,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "PowerShell/PowerShell",
+      "label": "good",
+      "probability_good_label": 0.9839991541184748,
+      "prediction": "good"
+    },
+    {
+      "repo": "pytest-dev/pytest-incremental",
+      "label": "uncertain",
+      "probability_good_label": 0.22193529003577947,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "hyperledger-archives/composer",
+      "label": "uncertain",
+      "probability_good_label": 0.00023147717734724868,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "erdDEVcode/elrondjs",
+      "label": "uncertain",
+      "probability_good_label": 8.900438026996286e-06,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "vitest-dev/vitest",
+      "label": "good",
+      "probability_good_label": 0.9416371709847478,
+      "prediction": "good"
+    },
+    {
+      "repo": "psf/black",
+      "label": "good",
+      "probability_good_label": 0.9753253741241091,
+      "prediction": "good"
+    },
+    {
+      "repo": "nodejs/node",
+      "label": "good",
+      "probability_good_label": 0.9928275984593568,
+      "prediction": "good"
+    },
+    {
+      "repo": "flutter/flutter",
+      "label": "good",
+      "probability_good_label": 0.9929297716168893,
+      "prediction": "good"
+    },
+    {
+      "repo": "dotnet/roslyn",
+      "label": "good",
+      "probability_good_label": 0.9718991521466819,
+      "prediction": "good"
+    },
+    {
+      "repo": "apache/spark",
+      "label": "good",
+      "probability_good_label": 0.9853208368564843,
+      "prediction": "good"
+    },
+    {
+      "repo": "microsoft/azure-pipelines-agent",
+      "label": "good",
+      "probability_good_label": 0.9568779857968375,
+      "prediction": "good"
+    },
+    {
+      "repo": "openjdk/jdk",
+      "label": "good",
+      "probability_good_label": 0.8935301973425858,
+      "prediction": "good"
+    },
+    {
+      "repo": "microsoft/winget-cli",
+      "label": "good",
+      "probability_good_label": 0.8004388536477296,
+      "prediction": "good"
+    },
+    {
+      "repo": "microsoft/generative-ai-for-beginners",
+      "label": "good",
+      "probability_good_label": 0.6301666073698211,
+      "prediction": "good"
+    },
+    {
+      "repo": "spinabot/brigade",
+      "label": "uncertain",
+      "probability_good_label": 0.1742310107847342,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "encode/django-rest-framework",
+      "label": "good",
+      "probability_good_label": 0.9952153600283271,
+      "prediction": "good"
+    },
+    {
+      "repo": "traefik/traefik",
+      "label": "good",
+      "probability_good_label": 0.9885126797076768,
+      "prediction": "good"
+    },
+    {
+      "repo": "golang/go",
+      "label": "good",
+      "probability_good_label": 0.9865923649072766,
+      "prediction": "good"
+    },
+    {
+      "repo": "op7418/guizang-ppt-skill",
+      "label": "uncertain",
+      "probability_good_label": 0.2152151161023544,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "prettier/prettier",
+      "label": "good",
+      "probability_good_label": 0.9850988812118399,
+      "prediction": "good"
+    },
+    {
+      "repo": "sansan0/TrendRadar",
+      "label": "uncertain",
+      "probability_good_label": 0.305045433593169,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "jwplayer/jwplayer",
+      "label": "uncertain",
+      "probability_good_label": 0.001189722392819399,
+      "prediction": "uncertain"
+    },
+    {
+      "repo": "encode/starlette",
+      "label": "good",
+      "probability_good_label": 0.954421715280787,
+      "prediction": "good"
+    },
+    {
+      "repo": "angular/angular",
+      "label": "good",
+      "probability_good_label": 0.9903758887068518,
+      "prediction": "good"
+    },
+    {
+      "repo": "666ghj/MiroFish",
+      "label": "uncertain",
+      "probability_good_label": 0.23344206072624366,
+      "prediction": "uncertain"
+    }
+  ]
+}
