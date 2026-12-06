@@ -26,37 +26,52 @@
 
 ## 👩🏽‍💻 **Setup and Installation**
 
-<Please feel free to edit this as the project progresses>
-
-Ensure that [uv](https://docs.astral.sh/uv/getting-started/installation/) is installed and available. Check with `uv --version`.
-
-Create uv virtual environment and install dependencies:
+### 1. Clone the repository
 
 ```bash
-uv sync --frozen --all-extras --all-groups
+git clone https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals.git
+cd Microsoft-3B-github-repo-trust-signals
 ```
 
-To update existing dependencies:
+### 2. Create and activate a virtual environment
 
 ```bash
-uv sync -U --all-extras --all-groups
+python3 -m venv venv
+source venv/bin/activate
 ```
 
-### Code Quality
-
-Format, lint, and type check (works for notebooks as well):
+### 3. Install dependencies
 
 ```bash
-uv run ruff format && uv run ruff check --fix && uv run ty check
+pip install -e .
+pip install jupyter pandas numpy scikit-learn matplotlib seaborn requests
 ```
 
-### Testing
-
-Run tests:
+### 4. Start Jupyter Notebook
 
 ```bash
-uv run pytest
+jupyter notebook
 ```
+
+Open the notebook you want to run from the Jupyter interface.
+
+### 5. GitHub API Token
+
+A GitHub token is optional but recommended because it increases the GitHub API rate limit when collecting repository data.
+
+To create a token:
+
+1. Visit [GitHub Personal Access Tokens](https://github.com/settings/personal-access-tokens/new).
+2. Create a fine-grained personal access token.
+3. Select access to public repositories.
+4. Copy the token.
+5. Add it to the notebook when prompted or set it as an environment variable.
+
+```bash
+export GITHUB_TOKEN="your_token_here"
+```
+
+**Important:** Never commit, upload, or share your GitHub token.
 
 ---
 
