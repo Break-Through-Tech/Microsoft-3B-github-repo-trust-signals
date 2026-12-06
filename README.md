@@ -75,6 +75,55 @@ export GITHUB_TOKEN="your_token_here"
 
 ---
 
+## 💻 **Command-Line Interface**
+
+The command-line interface is available in a separate repository:
+
+[**Original Repo Detector CLI**](https://github.com/elizabethchanda27/original-repo-detector)
+
+### Setup
+
+```bash
+git clone https://github.com/elizabethchanda27/original-repo-detector.git
+cd original-repo-detector
+```
+
+Create and activate a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Install the CLI and its dependencies:
+
+```bash
+pip install -e .
+```
+
+### Use the CLI
+
+Run the detector by providing a GitHub repository in `owner/name` format:
+
+```bash
+repo-detector owner/repository
+```
+
+Example:
+
+```bash
+repo-detector tensorflow/tensorflow
+```
+
+The CLI checks GitHub’s public repository records and reports whether the repository is:
+
+- An original repository
+- A fork
+- Generated from a template
+- Not found
+
+It also displays the repository’s supporting GitHub evidence and logistic regression trust estimate when the required repository features are available.
+
 ## 🏗️ **Project Overview**
 
 This Microsoft-sponsored Break Through Tech AI Studio project investigates which signals can help developers assess the trustworthiness of public GitHub repositories. Using public GitHub data, we analyzed repository activity, maintenance history, community participation, releases, forks, licenses, and pull requests.
