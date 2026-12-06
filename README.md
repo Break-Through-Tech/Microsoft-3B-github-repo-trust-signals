@@ -118,22 +118,31 @@ During evaluation, we identified that `days_since_last_release` and `forks_check
 
 
 ---
-
 ## 📈 **Results & Key Findings**
 
-In a snapshot of 166 GitHub repositories, repository age looked like a strong predictor until we added 30 older repositories selected for maintenance concerns. Recent push activity showed promise, but we selected some comparison repositories because development had slowed or stopped. We need to test that signal on repositories selected independently of their activity.
+In our preliminary analysis of 166 GitHub repositories, repository age initially appeared to be a strong predictor. However, after adding 30 older repositories selected for maintenance concerns, its AUC decreased from 0.976 to 0.708. This showed that repository age alone was not a reliable measure of repository trustworthiness.
 
-See the [dataset comparison chart in PR #11](https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/pull/11/files) (`research_milestone1/figures/dataset_versions.png`).
+Using the consolidated dataset of 240 repositories, contributor count, merged pull requests, and days since the last commit were among the strongest individual signals. License status alone was a weaker predictor, with an AUC close to random performance.
 
-**You might consider describing the following (as applicable):**
+The finalized logistic regression model achieved 94% accuracy, 91% precision, 100% recall, and a 95% F1-score for the Good repository class. The model correctly identified all 31 Good repositories in the test set, while three repositories from the other class were incorrectly classified as Good.
 
-* Performance metrics (e.g., Accuracy, F1 score, RMSE)
-* How your model performed
-* Insights from evaluating model fairness
+We also evaluated the model using a temporal split. The advanced validation split achieved 88% accuracy and a 0.9675 ROC-AUC, while the test partition achieved 85% accuracy and a 0.9517 ROC-AUC. These results show that the model performed well when evaluated on repository groups separated by time.
 
-**Potential visualizations to include:**
+The model showed that contributor activity, repository age, merged pull requests, and recent activity contributed strongly to the final estimate. However, the results also showed that some scores and AUC values were inflated by feature overlap and dataset construction. For this reason, the score is presented as an exploratory estimate based on the study dataset rather than a definitive safety classification.
 
-* Confusion matrix, precision-recall curve, feature importance plot, prediction distribution, outputs from fairness or explainability tools
+### Visualizations
+
+#### Final Model Confusion Matrix and ROC Curve
+
+![Final logistic regression confusion matrix and ROC curve](data/findings/final-model-confusion-matrix-roc.png)
+
+#### Model Feature Contributions
+
+![Logistic regression feature coefficients](data/findings/logistic-regression-feature-coefficients.png)
+
+#### Baseline and Advanced Confusion Matrices
+
+![Baseline and advanced confusion matrices](data/findings/baseline-advanced-confusion-matrices.png)
 
 ---
 
