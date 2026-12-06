@@ -82,9 +82,25 @@ We explored repository age, recent activity, contributor count, merged pull requ
 
 Our analysis showed that contributor count, merged pull requests, and days since the last commit were among the strongest individual signals. Repository age initially appeared to be a strong signal, but its AUC decreased from 0.976 to 0.708 after the dataset was expanded. This showed that repository age alone was not a reliable measure of trustworthiness.
 
-**Potential visualizations to include:**
+### Visualizations
 
-* Plots, charts, heatmaps, feature visualizations, sample dataset images
+#### Repository Signals by Age Group
+
+![Repository age signal heatmap](data/findings/repository-age-signal-heatmap.png)
+
+This heatmap compares repository signals across different age groups. It shows how popularity, activity, and repository characteristics vary depending on repository age.
+
+#### Repository Activity
+
+![Non-merge commits during the 90-day window](data/findings/non-merge-commits-90-day-window.png)
+
+This chart compares default-branch non-merge commits during a frozen 90-day period to examine repository maintenance activity.
+
+#### Preliminary Separability of Individual Signals
+
+![Preliminary separability of individual signals](data/findings/individual-signal-auc.png)
+
+This chart compares the individual AUC values of the repository features. Contributor count, merged pull requests, and days since the last commit were among the strongest individual signals, while license status was weaker.
 
 ---
 
