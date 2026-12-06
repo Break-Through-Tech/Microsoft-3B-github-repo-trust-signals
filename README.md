@@ -1,12 +1,6 @@
 # GitHub Repository Trust Signals
 
-> 💡 **Note for the team:** This is just a template. Update the above title with your AI Studio Challenge Project name. Remove all guidance notes and example text in this template and populate this README with your own content. You can work on this README throughout AI Studio, and get feedback from your AI Studio Coach and Challenge Advisor before finalizing it.  
-
----
-
 ### 👥 **Team Members**
-
-**Example:**
 
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
@@ -20,14 +14,13 @@
 
 ## 🎯 **Project Highlights**
 
-- Analyzed a fixed snapshot of 166 public GitHub repositories.
-- Tested repository age and time since the last push as potential trust signals using logistic regression.
-- Found that repository age became a weaker predictor after adding 30 older repositories selected for maintenance concerns.
-
-- Developed a machine learning model using `[model type/technique]` to address `[challenge project task]`.
-- Achieved `[key metric or result]`, demonstrating `[value or impact]` for `[host company]`.
-- Generated actionable insights to inform business decisions at `[host company or stakeholders]`.
-- Implemented `[specific methodology]` to address industry constraints or expectations.
+- Analyzed a finalized dataset of approximately 240 public GitHub repositories from the Team 3A and Team 3B repository lists.
+- Tested repository age, time since the last push, contributor count, releases, forks, licenses, and merged pull requests as potential trust signals using logistic regression.
+- Found that repository age and activity were useful signals, but they should not be interpreted alone because newer or less frequently updated repositories may still be legitimate.
+- Developed an interpretable logistic regression model to estimate how closely a repository matches known-good examples.
+- Produced a 0–100 exploratory score that summarizes the model’s estimate for each repository.
+- Generated feature-based explanations showing how repository activity, maintenance, contributors, releases, forks, licenses, and pull requests influenced each score.
+- Implemented live GitHub API collection, feature preprocessing, missing-value handling, retry support, checkpointing, and contributor pagination to support scoring new repositories.
 
 ---
 
@@ -135,13 +128,14 @@ See the [dataset comparison chart in PR #11](https://github.com/Break-Through-Te
 ---
 
 ## 🚀 **Next Steps**
-
-- Validate time since the last push on a new set of repositories selected independently of their recent activity.
-- Include well-maintained repositories with infrequent pushes to test whether the model can distinguish stable projects from abandoned ones.
-
-* What are some of the limitations of your model?
-* What would you do differently with more time/resources?
-* What additional datasets or techniques would you explore?
+- Test the model on a larger and more diverse set of repositories.
+- Include well-maintained repositories with infrequent updates.
+- Improve preprocessing and handling of missing GitHub data.
+- Evaluate whether the model is biased toward older or more popular repositories.
+- Compare logistic regression with additional models.
+- Improve score calibration and continue testing the website and CLI.
+- Use historical GitHub data to evaluate how stable repository scores are over time.
+- Continue reviewing limitations, including changing GitHub data, missing values, and potential bias against newer or smaller repositories.
 
 ---
 
@@ -154,12 +148,17 @@ This project is licensed under the MIT License.
 
 ---
 
-## 📄 **References** (Optional but encouraged)
+## 📄 **References**
 
-Cite relevant papers, articles, or resources that supported your project.
+- [GitHub REST API Documentation](https://docs.github.com/en/rest)
+- [GitHub Projects Documentation](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
+- [Six Million Suspected Fake Stars in GitHub](https://arxiv.org/abs/2412.13459)
+- [Inside GitHub's Fake Star Economy](https://awesomeagents.ai/news/github-fake-stars-investigation/)
+- [Vouch](https://github.com/mitchellh/vouch)
+- [StarScout](https://github.com/hehao98/StarScout)
 
 ---
 
-## 🙏 **Acknowledgements** (Optional but encouraged)
+## 🙏 **Acknowledgements** 
 
-Thank your Challenge Advisor, host company representatives, TA, and others who supported your project.
+We thank David Koleczek for his guidance as our Challenge Advisor, Sai Duddu for his support as our AI Studio Coach, and Break Through Tech and Microsoft for providing the project opportunity and real-world challenge context.
