@@ -58,28 +58,17 @@ Run tests:
 uv run pytest
 ```
 
-### GitHub API Token
-
-This is optional but recommended. The [GitHub API client](src/gh_signals/github_client.py) can be provided authentication with your GitHub account for higher rate limits. There are a few options to do this:
-- (Recommended) Install the [GH CLI](https://cli.github.com/) and run `gh auth token`
-- Set a `GITHUB_TOKEN` environment variable
-  - Go to [New fine-grained personal access token](https://github.com/settings/personal-access-tokens/new)
-  - Name, description, expiration can be anything. Owner should be your account
-  - Set Repository access to "Public repositories" and no permissions
-  - Generate token
-  - Copy and set it as an [environment variable](https://en.wikipedia.org/wiki/Environment_variable) on your system
-
-**Important**: NEVER commit, include in a notebook, or share your token!
-
 ---
 
 ## 🏗️ **Project Overview**
 
-This Microsoft-sponsored Break Through Tech AI Studio project investigates which signals help developers assess the trustworthiness of public GitHub repositories. We study repository activity, maintenance history, and other public GitHub data to identify signals that can support an assessment and give developers evidence they can inspect.
+This Microsoft-sponsored Break Through Tech AI Studio project investigates which signals can help developers assess the trustworthiness of public GitHub repositories. Using public GitHub data, we analyzed repository activity, maintenance history, community participation, releases, forks, licenses, and pull requests.
 
-- How this project is connected to the Break Through Tech AI Program
-- Your AI Studio host company and the project objective and scope
-- The real-world significance of the problem and the potential impact of your work
+The project is part of the Break Through Tech AI Studio program, where students work with industry partners on real-world machine learning challenges. Our goal was to develop an interpretable logistic regression model that produces an exploratory 0–100 score for new repositories.
+
+The website and command-line interface allow users to enter a public GitHub repository, collect its current GitHub data, calculate the required features, and view the model’s score and strongest feature contributions. This gives developers additional evidence to inspect when researching unfamiliar repositories.
+
+The project is especially relevant as the number of GitHub repositories and coding-agent-generated projects continues to grow. However, the score is not a definitive safety or maliciousness classification. It is intended to support human review and help users understand which repository signals influenced the model’s estimate.
 
 ---
 
@@ -87,10 +76,11 @@ This Microsoft-sponsored Break Through Tech AI Studio project investigates which
 
 For the preliminary activity analysis, we used a fixed snapshot of 166 public GitHub repositories: 112 known-good repositories and 54 comparison examples. The comparison group included 30 older repositories selected for maintenance concerns. We checked for duplicate repositories and missing metadata, then compared repository age and time since the last push across groups.
 
-* The dataset(s) used: origin, format, size, type of data
-* Data exploration and preprocessing approaches
-* Insights from your Exploratory Data Analysis (EDA)
-* Challenges and assumptions when working with the dataset(s)
+For the final analysis, we combined the Team 3A and Team 3B repository lists into a consolidated dataset of 240 repositories: 142 Good and 98 Uncertain. GitHub repository and contributor data were collected through the GitHub REST API and stored in CSV format.
+
+We explored repository age, recent activity, contributor count, merged pull requests, releases, forks, licenses, and other repository-level features. Most features had more than 97% coverage across the dataset. Days since last release had the lowest coverage at 74.6%, so missing release values were handled during preprocessing.
+
+Our analysis showed that contributor count, merged pull requests, and days since the last commit were among the strongest individual signals. Repository age initially appeared to be a strong signal, but its AUC decreased from 0.976 to 0.708 after the dataset was expanded. This showed that repository age alone was not a reliable measure of trustworthiness.
 
 **Potential visualizations to include:**
 
@@ -100,11 +90,15 @@ For the preliminary activity analysis, we used a fixed snapshot of 166 public Gi
 
 ## 🧠 **Model Development**
 
-We used logistic regression to test repository age and time since the last push as potential trust signals. We compared model performance across dataset versions to see how adding older repositories with maintenance concerns affected the results. This was a preliminary test of those two signals.
+We developed and evaluated logistic regression models using repository activity, maintenance history, contributor behavior, releases, forks, licenses, and pull requests. Logistic regression was selected because it provided interpretable feature contributions that could be integrated into the final website and CLI.
 
-* Model(s) used (e.g., CNN with transfer learning, regression models)
-* Feature selection and Hyperparameter tuning strategies
-* Training setup (e.g., % of data for training/validation, evaluation metric, baseline performance)
+We first trained a baseline model using 106 repositories, then expanded the dataset to more than 240 repositories by combining the Team 3A and Team 3B datasets. The finalized model used the approved GitHub signals after comparing feature performance and investigating possible leakage.
+
+The data was divided into training and testing sets, and the features were preprocessed using missing-value handling and standard scaling. We evaluated the models using AUC, accuracy, precision, recall, F1-score, confusion matrices, and ROC curves. Several individual signals achieved AUC scores above 0.80, while repository age decreased from an AUC of 0.976 to 0.708 as the dataset expanded.
+
+Contributor count, merged pull requests, and days since the last commit were among the strongest individual signals. License status alone was a weak signal, with an AUC close to random performance. We also found that `days_since_last_release` had only 74.6% coverage, making it the main missing-data concern.
+
+During evaluation, we identified that `days_since_last_release` and `forks_checked` could inflate model performance. After removing these features, the model metrics improved significantly and provided a more reliable basis for the final composite score. The final logistic regression model was integrated into the website and CLI to score live repositories and display the features contributing to each estimate.
 
 
 ---
