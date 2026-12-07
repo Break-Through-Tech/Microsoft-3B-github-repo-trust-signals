@@ -222,12 +222,9 @@ The model showed that contributor activity, repository age, merged pull requests
 
 ---
 
-## 📝 **License**
+## 📝 License
 
-Specify how your project can be used by others. Choose an appropriate license and link it here (e.g., MIT, Apache 2.0). Make sure your Challenge Advisor approves of the selected license type. 
-
-**Example:**
-This project is licensed under the MIT License.
+This project is licensed under the [MIT License](https://opensource.org/license/mit/).
 
 ---
 
