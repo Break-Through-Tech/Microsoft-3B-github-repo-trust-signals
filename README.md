@@ -9,7 +9,7 @@
 | Zara Rahim | [@zararahim](https://github.com/zararahim) | Data preprocessing, feature engineering, model integration, and website/CLI testing |
 | Elizabeth Chanda | [@elizabethchanda27](https://github.com/elizabethchanda27)      | Designed and developed the Original Repository Detector website, contributing to its CLI implementation, research visualizations, and model-based composite score integration. Developed contributor-level trust signals through data collection, exploratory data analysis (EDA), visualization, and feature engineering for machine learning integration. Expanded the dataset by researching high-visibility and viral GitHub repositories. |
 | Chris Park       | @chrispark    | Model evaluation, performance analysis, results interpretation           |
-
+| Darren Chen | [@chenfenlei](https://github.com/chenfenlei) | Built the shared Python library and CLI to consolidate team datasets, validate inputs, preserve missing values and measured zeros, and generate validation reports. Added temporal data integration and automated tests. [PR #21](https://github.com/Break-Through-Tech/Microsoft-3B-github-repo-trust-signals/pull/21). |
 ---
 
 ## 🎯 **Project Highlights**
